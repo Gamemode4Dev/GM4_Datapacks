@@ -92,9 +92,6 @@
             "fallback": "Items placed inside a disassembler will be broken into its base ingots.\n\nThe return is based on the percent durability left on the item."
           }
         ]
-      ],
-      "grants": [
-        "description"
       ]
     }
   ]

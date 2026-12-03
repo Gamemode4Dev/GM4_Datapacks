@@ -1,12 +1,14 @@
 potion_id,"effect_id","effect_amplifier","effect_duration"
 awkward,,1,
 fire_resistance,fire_resistance,1,3:00
+freezing,freezing,1,0:45
 harming,instant_damage,1,0:00
 healing,instant_health,1,0:00
 infested,infested,1,3:00
 invisibility,invisibility,1,3:00
 leaping,jump_boost,1,3:00
 long_fire_resistance,fire_resistance,1,8:00
+long_freezing,freezing,1,1:30
 long_invisibility,invisibility,1,8:00
 long_leaping,jump_boost,1,8:00
 long_night_vision,night_vision,1,8:00

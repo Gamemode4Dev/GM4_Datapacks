@@ -1,6 +1,7 @@
 {
     "values": [
         "minecraft:drowned",
+        "minecraft:frostbite",
         "minecraft:husk",
         "minecraft:zombie",
         "minecraft:zombie_villager"

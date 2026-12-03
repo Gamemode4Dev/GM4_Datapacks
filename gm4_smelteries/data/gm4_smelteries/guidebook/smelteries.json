@@ -116,9 +116,6 @@
             "fallback": "When something is smelted in the smeltery there is a chance that the cauldron behind it will fill with lava.\n\nWith a continuous smelting process, it's possible to keep a smeltery fueled with the extra lava."
           }
         ]
-      ],
-      "grants": [
-        "description"
       ]
     }
   ]

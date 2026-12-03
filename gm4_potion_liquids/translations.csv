@@ -2,6 +2,7 @@ key,en_us
 advancement.gm4.potion_liquids.description,"Come on in, the air's fine"
 advancement.gm4.potion_liquids.title,Fizzy Lifting Drink
 container.gm4.liquid_tank.fire_resistance,Fire Resistance Potion Tank
+container.gm4.liquid_tank.freezing,Freezing Potion Tank
 container.gm4.liquid_tank.floating,Floating Potion Tank
 container.gm4.liquid_tank.harming,Harming Potion Tank
 container.gm4.liquid_tank.healing,Healing Potion Tank

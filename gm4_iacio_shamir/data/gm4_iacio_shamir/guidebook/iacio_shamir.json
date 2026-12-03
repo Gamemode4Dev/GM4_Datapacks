@@ -62,7 +62,7 @@
         [
           {
             "translate": "text.gm4.guidebook.iacio_shamir.usage",
-            "fallback": "The Iacio Shamir is found on Barium Bands. It can be placed onto chestplates.\n\nItems, Tridents, Ender Pearls, Splash and Lingering Potions, Snowballs, and Eggs will fly farther when thrown."
+            "fallback": "The Iacio Shamir is found on Barium Bands. It can be placed onto chestplates.\n\nItems, Tridents, Ender Pearls, Splash and Lingering Potions, Snowballs, Ice Balls, and Eggs will fly farther when thrown."
           }
         ]
       ]
