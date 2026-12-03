@@ -1,5 +1,5 @@
 {
-  "last_commit": "52ab3684570b1034acb4f1d07766c2ddde803b2d",
+  "last_commit": "34cabe12d620d5e9e8a99163355524125bbfc6a4",
   "modules": [
     {
       "id": "gm4_animi_shamir",
@@ -1817,13 +1817,16 @@
     {
       "id": "gm4_pig_tractors",
       "name": "Pig Tractors",
-      "version": "1.10.1",
-      "hash": "9865c254cf46332b2cc7f0c97c96f1c273c8cc76",
+      "version": "1.11.0",
+      "hash": "2f292b97dd6fff07419c705b1f6613ccc5e1c2bc",
       "video_link": "https://www.youtube.com/watch?v=7i0WFHUfBXs",
       "wiki_link": "https://wiki.gm4.co/wiki/Pig_Tractors",
       "credits": {
         "Creator": [
           "Bloo"
+        ],
+        "Updated by": [
+          "Misode"
         ],
         "Icon Design": [
           "Hozz"
@@ -2827,8 +2830,8 @@
     {
       "id": "gm4_resource_pack",
       "name": "Resource Pack",
-      "version": "1.5.12",
-      "hash": "8880290ac349443f44308c6bd195bce14f56a71d",
+      "version": "1.5.13",
+      "hash": "07ef005205de920fcd56f52befb08ed0024f6730",
       "video_link": "",
       "wiki_link": "",
       "credits": {

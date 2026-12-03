@@ -14,6 +14,7 @@ Pig are great at eating food, so they should be great at farming.<!--$pmc:header
 
 ### Credits
 - Creator: [Bloo](https://bsky.app/profile/bloo.boo)
+- Updated by: [Misode](https://bsky.app/profile/misode.dev)
 - Icon Design: Hozz
 
 ---
