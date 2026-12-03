@@ -1,6 +1,6 @@
 id: gm4_pig_tractors
 name: Pig Tractors
-version: 1.10.X
+version: 1.11.X
 
 data_pack:
   load: .
@@ -27,5 +27,7 @@ meta:
     credits:
       Creator:
         - Bloo
+      Updated by:
+        - Misode
       Icon Design:
         - Hozz
