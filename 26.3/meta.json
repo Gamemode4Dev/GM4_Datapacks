@@ -1,5 +1,5 @@
 {
-  "last_commit": "34cabe12d620d5e9e8a99163355524125bbfc6a4",
+  "last_commit": "a7bf1e725f7d9315eeecda1da0b607ad1e687be8",
   "modules": [
     {
       "id": "gm4_animi_shamir",
@@ -36,8 +36,8 @@
     {
       "id": "gm4_apple_trees",
       "name": "Apple Trees",
-      "version": "2.7.1",
-      "hash": "b8fc9a3bcd4100620276b775de1e23e7d17430ad",
+      "version": "2.7.2",
+      "hash": "77e4599c70d41f8d8658f90858a455560b3c0620",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Apple_Trees",
       "credits": {
@@ -2441,8 +2441,8 @@
     {
       "id": "gm4_towering_trees",
       "name": "Towering Trees",
-      "version": "1.2.2",
-      "hash": "471965e1224517ee2f9f46a2c301b79da668944c",
+      "version": "1.2.3",
+      "hash": "9e1e929be2fcc195049b921637d7caaffc6b9431",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Towering_Trees",
       "credits": {
@@ -2830,8 +2830,8 @@
     {
       "id": "gm4_resource_pack",
       "name": "Resource Pack",
-      "version": "1.5.13",
-      "hash": "07ef005205de920fcd56f52befb08ed0024f6730",
+      "version": "1.5.14",
+      "hash": "fcd00ed22c0394ff0afd7aa2ba19b1e7c2f60c3f",
       "video_link": "",
       "wiki_link": "",
       "credits": {
@@ -3061,8 +3061,8 @@
     "lib_trees": {
       "id": "gm4_trees",
       "name": "Gamemode 4 Trees",
-      "version": "1.6.1",
-      "hash": "33a70318ada6af0b79e740c2f21818a73e1ca788",
+      "version": "1.6.2",
+      "hash": "766d412ec8b6ea142540c5b1831166e0d0ed8e14",
       "video_link": "",
       "wiki_link": "",
       "credits": {
