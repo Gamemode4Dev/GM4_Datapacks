@@ -180,7 +180,7 @@ def publish_smithed(ctx: Context, config: ManifestConfig, file_name: str):
     """Attempts to publish pack to smithed"""
     auth_token = os.getenv(SMITHED_AUTH_KEY, None)
     logger = parent_logger.getChild(f"smithed.{ctx.project_id}")
-    mc_version_dir = os.getenv("VERSION", "26.3-rc-1")
+    mc_version_dir = os.getenv("VERSION", "26.3")
     manifest = ManifestCacheModel.model_validate(ctx.cache["gm4_manifest"].json)
     project_id = stem if (stem:=ctx.directory.stem).startswith("lib") else ctx.project_id
 
