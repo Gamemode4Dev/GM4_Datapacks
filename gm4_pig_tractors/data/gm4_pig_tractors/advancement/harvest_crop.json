@@ -44,6 +44,10 @@
                       }
                     }
                   }
+                },
+                {
+                  "type": "minecraft:any_of",
+                  "terms": "#gm4_pig_tractors:harvestable_crop"
                 }
               ]
             }

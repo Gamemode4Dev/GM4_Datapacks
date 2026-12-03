@@ -14,3 +14,6 @@ execute if items entity @s weapon.offhand #gm4_pig_tractors:seeds run return run
 
 # otherwise, use predefined order
 function gm4_pig_tractors:plant/use_predefined_order
+
+# function tag hook for other data packs
+function #gm4_pig_tractors:plant_seed
