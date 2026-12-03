@@ -4,9 +4,9 @@ def beet_default(ctx: Context):
     ctx.assets.description = [
 			"Merged Developer Resources\n",
 			{
-				"text": f"Development Only!",
+				"text": "Development Only!",
 				"color": "red"
 			}
 		]
-    ctx.assets.min_format = 97
-    ctx.assets.max_format = 97
+    ctx.assets.min_format = 104
+    ctx.assets.max_format = 104
