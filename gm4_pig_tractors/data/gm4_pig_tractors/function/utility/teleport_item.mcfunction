@@ -6,4 +6,4 @@
 data modify entity @s PickupDelay set value 0
 
 # teleport item to player
-tp @e[type=item,tag=gm4_pig_tractors_item] ~ ~ ~
+tp @s ~ ~ ~
