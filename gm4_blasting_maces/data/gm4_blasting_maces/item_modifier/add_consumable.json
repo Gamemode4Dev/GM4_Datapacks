@@ -4,8 +4,7 @@
     "minecraft:consumable": {
       "consume_seconds": 100000,
       "animation": "bow",
-      "has_consume_particles": false,
-      "sound": "minecraft:intentionally_empty"
+      "has_consume_particles": false
     }
   }
 }

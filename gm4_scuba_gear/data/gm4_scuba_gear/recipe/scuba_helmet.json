@@ -45,6 +45,7 @@
       "!minecraft:enchantable": {},
       "minecraft:equippable": {
         "slot": "head",
+        "equip_sound": "item.armor.equip_generic",
         "asset_id": "gm4_scuba_gear:scuba",
         "camera_overlay": "gm4_scuba_gear:misc/scuba_helmet"
       },

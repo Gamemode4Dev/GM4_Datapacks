@@ -21,8 +21,8 @@
               "minecraft:item_model": "gm4_scuba_gear:wetsuit",
               "minecraft:equippable": {
                 "slot": "legs",
-                "asset_id": "gm4_scuba_gear:scuba",
-                "equip_sound": "minecraft:intentionally_empty"
+                "equip_sound": "item.armor.equip_generic",
+                "asset_id": "gm4_scuba_gear:scuba"
               },
               "minecraft:enchantments": {
                 "gm4_scuba_gear:wetsuit": 1
