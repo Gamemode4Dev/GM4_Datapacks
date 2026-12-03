@@ -1,6 +1,7 @@
 # Confirms the block type and selects it for planting
 # @s = player on a pig tractor on farmland
 # at @s
+# run from gm4_pig_tractors:till/till_block
 # run from advancement gm4_pig_tractors:plant_seed
 
 # revoke

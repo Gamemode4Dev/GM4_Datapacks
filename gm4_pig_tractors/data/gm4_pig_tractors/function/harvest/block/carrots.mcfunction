@@ -1,7 +1,7 @@
 # Harvests carrots and tries to replant it
 # @s = player on a pig tractor on farmland
 # at @s
-# run from advancement gm4_pig_tractors:block_detection/carrots
+# run from gm4_pig_tractors:harvest/harvest_crop
 
 # destroy crop
 setblock ~ ~ ~ air destroy
