@@ -25,6 +25,7 @@
       ],
       "condition": {
         "type": "minecraft:location_check",
+        "offsetY": -1,
         "predicate": {
           "block": {
             "blocks": [
@@ -75,6 +76,7 @@
       ],
       "condition": {
         "type": "minecraft:location_check",
+        "offsetY": -1,
         "predicate": {
           "block": {
             "blocks": "minecraft:coarse_dirt"
@@ -137,6 +139,7 @@
       ],
       "condition": {
         "type": "minecraft:location_check",
+        "offsetY": -1,
         "predicate": {
           "block": {
             "blocks": "minecraft:grass_block"
