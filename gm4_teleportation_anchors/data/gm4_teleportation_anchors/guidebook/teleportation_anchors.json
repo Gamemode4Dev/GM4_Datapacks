@@ -151,9 +151,6 @@
             "recipe": "gm4_teleportation_anchors:teleportation_anchor"
           }
         ]
-      ],
-      "grants": [
-        "description"
       ]
     },
     {
@@ -189,9 +186,6 @@
             "fallback": "If a user eats chorus fruit, they can also be teleported to an anchor, but must wait some time before doing so again.\n\nIf they try to teleport during this cooldown, they will just be jammed."
           }
         ]
-      ],
-      "grants": [
-        "description"
       ]
     }
   ]
