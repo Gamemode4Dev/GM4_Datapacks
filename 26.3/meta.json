@@ -1,5 +1,5 @@
 {
-  "last_commit": "84270a527c6c3d77643c109fb84fc9b78a320ce9",
+  "last_commit": "f16e475c1eed6b195d5aa0efa27ca00687864356",
   "modules": [
     {
       "id": "gm4_animi_shamir",
@@ -235,8 +235,8 @@
     {
       "id": "gm4_block_compressors",
       "name": "Block Compressors",
-      "version": "1.8.1",
-      "hash": "a64bfbc109237d16e227ddd9096f3535496e8548",
+      "version": "1.8.2",
+      "hash": "d667ada2897e4162d767fe2c1b6a91550d28dfc5",
       "video_link": "https://www.youtube.com/watch?v=sdrTJYjL8C0",
       "wiki_link": "https://wiki.gm4.co/wiki/Block_Compressors",
       "credits": {
@@ -699,8 +699,8 @@
     {
       "id": "gm4_disassemblers",
       "name": "Disassemblers",
-      "version": "2.7.1",
-      "hash": "83ed0745db7fa69ff82681ab275a476f5732ebd3",
+      "version": "2.7.2",
+      "hash": "9bed5e447fdf6c690beb69a31bffb9983ba28143",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Disassemblers",
       "credits": {
@@ -749,8 +749,8 @@
     {
       "id": "gm4_display_frames",
       "name": "Display Frames",
-      "version": "1.8.1",
-      "hash": "077baf6d11cc76e78be01db9b62298b82d5f2286",
+      "version": "1.8.2",
+      "hash": "c763b22ead139e13aec8c091c2a678949640913b",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Display_Frames",
       "credits": {
@@ -910,8 +910,8 @@
     {
       "id": "gm4_ender_hoppers",
       "name": "Ender Hoppers",
-      "version": "1.10.1",
-      "hash": "1e73b1a327dacfcf68776846ed7e04cdbc6780e7",
+      "version": "1.10.2",
+      "hash": "8fdac7df32be4d079a66f6a0fbc00c3292eda33f",
       "video_link": "https://www.youtube.com/watch?v=wrwg4BDgEGU",
       "wiki_link": "https://wiki.gm4.co/wiki/Ender_Hoppers",
       "credits": {
@@ -1023,8 +1023,8 @@
     {
       "id": "gm4_guidebook",
       "name": "Guidebook",
-      "version": "3.4.1",
-      "hash": "6a266b606a87d99713a489aa5905cfd08df49445",
+      "version": "3.4.2",
+      "hash": "21860145bf56a69a80251a75ea8f83c10acd1e5c",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Guidebook",
       "credits": {
@@ -1092,8 +1092,8 @@
     {
       "id": "gm4_horsemanship",
       "name": "Horsemanship",
-      "version": "1.1.1",
-      "hash": "f010858a0c74cb4ccd1381b516f776e36ca55716",
+      "version": "1.1.2",
+      "hash": "0bb8cf173ce160326b3ab81e5eba7832e99c2a7c",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Horsemanship",
       "credits": {
@@ -1220,8 +1220,8 @@
     {
       "id": "gm4_lightning_in_a_bottle",
       "name": "Lightning in a Bottle",
-      "version": "1.10.1",
-      "hash": "2430fe4251f7220e674ca254d57e71eb7e3177fd",
+      "version": "1.10.2",
+      "hash": "701adc434549000847302e1f91c02ae59db55154",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Lightning_in_a_Bottle",
       "credits": {
@@ -1257,8 +1257,8 @@
     {
       "id": "gm4_liquid_minecarts",
       "name": "Liquid Minecarts",
-      "version": "1.10.1",
-      "hash": "2cea7f66b8960ed616fae9665c2e73e02a1a5014",
+      "version": "1.10.2",
+      "hash": "25efe1841bce60d5d0f09894d9868c651f8c8deb",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Liquid_Tanks/Liquid_Minecarts",
       "credits": {
@@ -1295,8 +1295,8 @@
     {
       "id": "gm4_liquid_tanks",
       "name": "Liquid Tanks",
-      "version": "3.2.1",
-      "hash": "5a50a2fb7c8619c4842cb8892023235158562532",
+      "version": "3.2.2",
+      "hash": "515942873ddb73d15321c6ff214360d7301f8446",
       "video_link": "https://www.youtube.com/watch?v=qa9lcbii1BE",
       "wiki_link": "https://wiki.gm4.co/wiki/Liquid_Tanks",
       "credits": {
@@ -1577,8 +1577,8 @@
     {
       "id": "gm4_monsters_unbound",
       "name": "Monsters Unbound",
-      "version": "1.3.1",
-      "hash": "450367d25084bf009679359407f232cb78de9df6",
+      "version": "1.3.2",
+      "hash": "e03e95e51191605fb8695e6e50a785d8b67bb45c",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Monsters_Unbound",
       "credits": {
@@ -1613,8 +1613,8 @@
     {
       "id": "gm4_mysterious_midnights",
       "name": "Mysterious Midnights",
-      "version": "1.9.1",
-      "hash": "d33107a951fdbe23d3ce2365ed5ad1503c22fced",
+      "version": "1.9.2",
+      "hash": "a47fc022c7add703cc5dea3dd08a04bb688b021f",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Mysterious_Midnights",
       "credits": {
@@ -1682,8 +1682,8 @@
     {
       "id": "gm4_orb_of_ankou",
       "name": "Orb of Ankou",
-      "version": "1.10.3",
-      "hash": "9356665850f7298ac227479ddec74a1b8a966678",
+      "version": "1.10.4",
+      "hash": "32d96aa3e0d130f532e6961181fd96f2b169c9cf",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Orb_of_Ankou",
       "credits": {
@@ -2089,8 +2089,8 @@
     {
       "id": "gm4_smelteries",
       "name": "Smelteries",
-      "version": "1.10.1",
-      "hash": "09ae6780f656e87a8f3cfe4be07ef3e0c8dd8f85",
+      "version": "1.10.2",
+      "hash": "84a214e00ddf8c798a6af991f0118c4763a3953e",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/smelteries",
       "credits": {
@@ -2130,8 +2130,8 @@
     {
       "id": "gm4_soul_glass",
       "name": "Soul Glass",
-      "version": "1.8.1",
-      "hash": "87300ef5e1f3654df99bb3cfecb2ad69108f49aa",
+      "version": "1.8.2",
+      "hash": "cbff3c0ec3978d3eafc6869dfddceac2d236fac0",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Soul_Glass",
       "credits": {
@@ -2300,8 +2300,8 @@
     {
       "id": "gm4_survival_refightalized",
       "name": "Survival Refightalized",
-      "version": "1.3.1",
-      "hash": "6c82202463158a6b1354a18217e8d7716c5fc7b1",
+      "version": "1.3.2",
+      "hash": "840baeb04c64caa843ac9f4dcdf61f5baeb4b105",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Survival_Refightalized",
       "credits": {
@@ -2366,8 +2366,8 @@
     {
       "id": "gm4_teleportation_anchors",
       "name": "Teleportation Anchors",
-      "version": "1.8.1",
-      "hash": "75df49661c2a82730aed30ffc459d5898b66536f",
+      "version": "1.8.2",
+      "hash": "49b24c63ffb98508546d93972454e9b94311e629",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Teleportation_Anchors",
       "credits": {
@@ -2478,8 +2478,8 @@
     {
       "id": "gm4_tunnel_bores",
       "name": "Tunnel Bores",
-      "version": "1.8.1",
-      "hash": "a7b2d08a6d22148d95c582e57ddf31449c71cb96",
+      "version": "1.8.2",
+      "hash": "251362be9c6d1c510eae26b34519e721acd744cc",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Tunnel_Bores",
       "credits": {
@@ -2711,8 +2711,8 @@
     {
       "id": "gm4_zauber_cauldrons",
       "name": "Zauber Cauldrons",
-      "version": "2.1.1",
-      "hash": "47344f5a0543b4bc729ac83bbf34581df06586eb",
+      "version": "2.1.2",
+      "hash": "b2bfcf479fd949a9973ebb763e2ee680cfd9de14",
       "video_link": "https://www.youtube.com/watch?v=Io1JTFUzyrc",
       "wiki_link": "https://wiki.gm4.co/wiki/Zauber_Cauldrons",
       "credits": {
@@ -2866,8 +2866,8 @@
     "lib_forceload": {
       "id": "gm4_forceload",
       "name": "Gamemode 4 Forceload",
-      "version": "1.7.1",
-      "hash": "4f2e78c1560494ade8ef4ce9b3be08fc9d77dd74",
+      "version": "1.7.2",
+      "hash": "0ca02c8bb1ddda3ae0fc1547545eb82e97646c1e",
       "video_link": "",
       "wiki_link": "",
       "credits": {
@@ -2947,8 +2947,8 @@
     "lib_machines": {
       "id": "gm4_machines",
       "name": "Gamemode 4 Machines",
-      "version": "1.6.1",
-      "hash": "0938327679dc8bb3a5c6d707febf671f667736ee",
+      "version": "1.6.2",
+      "hash": "fd2958a3a6971ba20942d9a995607331a45d77ad",
       "video_link": "",
       "wiki_link": "",
       "credits": {
@@ -3001,8 +3001,8 @@
     "lib_player_motion": {
       "id": "gm4_player_motion",
       "name": "Gamemode 4 Player Motion",
-      "version": "1.3.0",
-      "hash": "fd080245682c94b40def203bc4c6438d2eaf2628",
+      "version": "1.3.1",
+      "hash": "5b37cf210899a138186c6d33df52a75ebbd02474",
       "video_link": "",
       "wiki_link": "",
       "credits": {
@@ -3031,8 +3031,8 @@
     "lib_potion_tracking": {
       "id": "gm4_potion_tracking",
       "name": "Gamemode 4 Potion Tracking",
-      "version": "1.5.1",
-      "hash": "c4571cc8bb85abaeab37cce287dccef9546839bb",
+      "version": "1.5.2",
+      "hash": "5a915d4bb496b76afadebeca643622e3c4bbce56",
       "video_link": "",
       "wiki_link": "",
       "credits": {
