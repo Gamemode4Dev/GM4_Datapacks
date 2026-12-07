@@ -1,5 +1,5 @@
 #@s = liquid tank, positioned at furnace
-#scheduled run from standard_liquids:util/furnace_fueling/furnace_start
+#scheduled run from standard_liquids:util/furnace_fueling/scheduled_fuel_furnace
 
 #remove hoe if not furnace not started
 execute if block ~ ~ ~ #gm4_standard_liquids:furnace[lit=false] if items block ~ ~ ~ container.1 *[custom_data~{tankhoe:1b}] run item replace block ~ ~ ~ container.1 with air
