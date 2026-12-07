@@ -9,6 +9,63 @@
         # place_sound: sound file to play when succesfully adding plant or changing stage, include namespace
         # display:[]  array of starting data for the all the block displays used, all data
 
+data modify storage gm4_blossoming_pots:flower_pots minecraft:icicle set value {\
+    place_sound:"minecraft:block.icicle.place",\
+    display:[\
+        {\
+            block_state:{\
+                id:"minecraft:icicle",\
+                properties:{\
+                    attached:"false",\
+                    vertical_direction:"down",\
+                    thickness:"frustum"\
+                }\
+            },\
+            transformation:{\
+                translation:[-0.25f,0.1435f,0.25f],\
+                left_rotation:[0.707f,0f,0f,0.707f],\
+                scale:[0.5f,0.5f,0.5f],\
+                right_rotation:[0.707f,0f,0f,0.707f]\
+            },\
+            Rotation:[0f,0f]\
+        },\
+        {\
+            block_state:{\
+                id:"minecraft:icicle",\
+                properties:{\
+                    attached:"false",\
+                    vertical_direction:"down",\
+                    thickness:"tip"\
+                }\
+            },\
+            transformation:{\
+                translation:[-0.25f,0.6435f,0.25f],\
+                left_rotation:[0.707f,0f,0f,0.707f],\
+                scale:[0.5f,0.5f,0.5f],\
+                right_rotation:[0.707f,0f,0f,0.707f]\
+            },\
+            Rotation:[0f,0f]\
+        }\
+    ]\
+}
+data modify storage gm4_blossoming_pots:flower_pots minecraft:ice_crystal set value {\
+    place_sound:"minecraft:block.ice_crystal.place",\
+    display:[\
+        {\
+            block_state:{\
+                id:"minecraft:ice_crystal"\
+            },\
+            transformation:{\
+                translation:[-0.2f,-0.25f,-0.2f],\
+                left_rotation:[0f,0f,0f,1f],\
+                scale:[0.4f,0.5f,0.4f],\
+                right_rotation:[0f,0f,0f,1f]\
+            },\
+            Rotation:[0f,0f]\
+        }\
+    ]\
+}
+
 data modify storage gm4_blossoming_pots:flower_pots minecraft:pale_hanging_moss set value {\
     place_sound:"minecraft:block.moss_carpet.place",\
     display:[\
