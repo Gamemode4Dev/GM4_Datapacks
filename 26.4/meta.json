@@ -1,11 +1,11 @@
 {
-  "last_commit": "a7bf1e725f7d9315eeecda1da0b607ad1e687be8",
+  "last_commit": "64bf2a3822f2c69d9ce60ed635c663ca533c3560",
   "modules": [
     {
       "id": "gm4_animi_shamir",
       "name": "Animi Shamir",
-      "version": "1.7.2",
-      "hash": "eda35035cb165cc021c1a11b2a6d8c05c4824d07",
+      "version": "1.8.0",
+      "hash": "797d78add570daba9ca44a722c219a9f26d53fda",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Metallurgy/Animi_Shamir",
       "credits": {
@@ -23,7 +23,7 @@
       "recommends": [],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": "Modifies items right after a player died, and might fight over those items with other Datapacks that do the same.",
@@ -36,8 +36,8 @@
     {
       "id": "gm4_apple_trees",
       "name": "Apple Trees",
-      "version": "2.7.2",
-      "hash": "77e4599c70d41f8d8658f90858a455560b3c0620",
+      "version": "2.8.0",
+      "hash": "287cc740c7c48ebc1857534a6b42d9c602cac91b",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Apple_Trees",
       "credits": {
@@ -59,7 +59,7 @@
       ],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": "Modifies the oak leaves loot table to no longer contain apples. May cause incompatibilities with Datapacks that also modify this loot table.",
@@ -72,8 +72,8 @@
     {
       "id": "gm4_audere_shamir",
       "name": "Audere Shamir",
-      "version": "1.7.2",
-      "hash": "3f89914efba3f9d5dde38bb3756cda02b91b835c",
+      "version": "1.8.0",
+      "hash": "a70cf3921d01ca843c807a9f53069580cb19231d",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Metallurgy/Audere_Shamir",
       "credits": {
@@ -91,7 +91,7 @@
       "recommends": [],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -104,8 +104,8 @@
     {
       "id": "gm4_balloon_animals",
       "name": "Balloon Animals",
-      "version": "1.4.8",
-      "hash": "8d5c49432993cc9b089bc76048a8119826b34bbe",
+      "version": "1.5.0",
+      "hash": "335371ceec6a48d38859ee9c3487c2001a436512",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Balloon_Animals",
       "credits": {
@@ -121,7 +121,7 @@
       "recommends": [],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -134,8 +134,8 @@
     {
       "id": "gm4_bat_grenades",
       "name": "Bat Grenades",
-      "version": "1.8.1",
-      "hash": "b8d33cc34a4a8874958318e14cdb473856ba7729",
+      "version": "1.9.0",
+      "hash": "2515277a8ffae0d9fd5033428560450564be2f00",
       "video_link": "https://www.youtube.com/watch?v=uUoEKtte1GQ",
       "wiki_link": "https://wiki.gm4.co/wiki/Bat_Grenades",
       "credits": {
@@ -154,7 +154,7 @@
       ],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": "Modifies the bat loot table. May cause incompatibilities with Datapacks that also modify this loot table.",
@@ -167,8 +167,8 @@
     {
       "id": "gm4_better_armour_stands",
       "name": "Better Armour Stands",
-      "version": "2.7.1",
-      "hash": "cd750b5e60355128b3b43dca44f35cd54149cc92",
+      "version": "2.8.0",
+      "hash": "330c08269b26340ee60edadea118d3d6bd638ba9",
       "video_link": "https://www.youtube.com/watch?v=ZBqmGpAXqmw",
       "wiki_link": "https://wiki.gm4.co/wiki/Better_Armour_Stands",
       "credits": {
@@ -192,7 +192,7 @@
       ],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -205,8 +205,8 @@
     {
       "id": "gm4_blasting_maces",
       "name": "Blasting Maces",
-      "version": "1.1.2",
-      "hash": "d97b5c4bf69a8ed73de05f79d2babc0dd67d6208",
+      "version": "1.2.0",
+      "hash": "4620cd0a0c3679f55c5c520034644a06e16d50f3",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Blasting_Maces",
       "credits": {
@@ -222,7 +222,7 @@
       "recommends": [],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -235,8 +235,8 @@
     {
       "id": "gm4_block_compressors",
       "name": "Block Compressors",
-      "version": "1.8.2",
-      "hash": "d667ada2897e4162d767fe2c1b6a91550d28dfc5",
+      "version": "1.9.0",
+      "hash": "e7ecd3d429d585be6643b5300b7b4d37f0778a74",
       "video_link": "https://www.youtube.com/watch?v=sdrTJYjL8C0",
       "wiki_link": "https://wiki.gm4.co/wiki/Block_Compressors",
       "credits": {
@@ -276,7 +276,7 @@
         "game_profile": "1db15fb6-29d3-435e-9fda-4681a853a64a"
       },
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -289,8 +289,8 @@
     {
       "id": "gm4_blossoming_pots",
       "name": "Blossoming Pots",
-      "version": "3.6.1",
-      "hash": "47a10e8d3925681b3124e42e0e4fcdd7d17541dc",
+      "version": "3.7.0",
+      "hash": "d4d47d463e8b948729a3b343c181e42410926a10",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Blossoming_Pots",
       "credits": {
@@ -308,7 +308,7 @@
       ],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -324,8 +324,8 @@
     {
       "id": "gm4_book_binders",
       "name": "Book Binders",
-      "version": "1.7.1",
-      "hash": "b65da2e03102cb83c7fc0bb2e57df0faf12b8b72",
+      "version": "1.8.0",
+      "hash": "afb4a7e1d9f35d58fe957b2f4566eea3745c5871",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Book_Binders",
       "credits": {
@@ -344,7 +344,7 @@
       ],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -357,8 +357,8 @@
     {
       "id": "gm4_bookshelf_inspector",
       "name": "Bookshelf Inspector",
-      "version": "1.6.1",
-      "hash": "c2bfbc71ed7bfd905b41fd719503ac380e0e17d8",
+      "version": "1.7.0",
+      "hash": "2c7765987d52559aef1d424b9c644a3b3b343210",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Bookshelf_Inspector",
       "credits": {
@@ -374,7 +374,7 @@
       "recommends": [],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -387,8 +387,8 @@
     {
       "id": "gm4_boots_of_ostara",
       "name": "Boots of Ostara",
-      "version": "1.10.1",
-      "hash": "60c4bbd4452e08501acb4afff5670f0192e6faf8",
+      "version": "1.11.0",
+      "hash": "02bb3c8192f8322e32577bdebc6ed7c9019a51d9",
       "video_link": "https://www.youtube.com/watch?v=H4UGM6_wGCE",
       "wiki_link": "https://wiki.gm4.co/wiki/Boots_of_Ostara",
       "credits": {
@@ -413,7 +413,7 @@
       ],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -426,8 +426,8 @@
     {
       "id": "gm4_calling_bell",
       "name": "Calling Bell",
-      "version": "1.7.1",
-      "hash": "a27ac146174855285d44b966b3baf8a80bbb302b",
+      "version": "1.8.0",
+      "hash": "febb55b36b3ac1e4dcc81147e21790be430566c8",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Calling_Bell",
       "credits": {
@@ -449,7 +449,7 @@
       ],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -462,8 +462,8 @@
     {
       "id": "gm4_cement_mixers",
       "name": "Cement Mixers",
-      "version": "1.7.1",
-      "hash": "9024b19bf461ef6e18dd7bae8aa5789df9cda1dc",
+      "version": "1.8.0",
+      "hash": "6a0cdb20f19638f93a08a47c1f843f0cc8a7b952",
       "video_link": "https://www.youtube.com/watch?v=qa9lcbii1BE",
       "wiki_link": "https://wiki.gm4.co/wiki/Liquid_Tanks/Cement_Mixers",
       "credits": {
@@ -481,7 +481,7 @@
       "recommends": [],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -494,8 +494,8 @@
     {
       "id": "gm4_chairs",
       "name": "Chairs",
-      "version": "1.8.2",
-      "hash": "669cb13c33bbc7f9df6a8164ff0c18e5df694094",
+      "version": "1.9.0",
+      "hash": "f2353ca1904e32a017caa6cc063cff8b04cbb099",
       "video_link": "https://www.youtube.com/watch?v=7KbBw1hEKdY",
       "wiki_link": "https://wiki.gm4.co/wiki/Chairs",
       "credits": {
@@ -515,7 +515,7 @@
       ],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": "Deprecated: This data pack will be removed in a future version",
@@ -528,8 +528,8 @@
     {
       "id": "gm4_cooler_caves",
       "name": "Cooler Caves",
-      "version": "2.7.1",
-      "hash": "17f850e64f92c810e04603c5c692d1adfeb7d007",
+      "version": "2.8.0",
+      "hash": "169cb794173bebc0237c33f38c2b716a06dd3c7c",
       "video_link": "https://www.youtube.com/watch?v=cAsXiwLWHFo",
       "wiki_link": "https://wiki.gm4.co/wiki/Orbis/Cooler_Caves",
       "credits": {
@@ -551,7 +551,7 @@
       ],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -564,8 +564,8 @@
     {
       "id": "gm4_cozy_campfires",
       "name": "Cozy Campfires",
-      "version": "1.7.1",
-      "hash": "d72b81e5642a2052924d3a40abd426add80b4cd4",
+      "version": "1.8.0",
+      "hash": "da6eb042969ac5f427318c9fe2b8a7e5654d75ed",
       "video_link": "https://www.youtube.com/watch?v=nvAbzAtDFhw",
       "wiki_link": "https://wiki.gm4.co/wiki/Cozy_Campfires",
       "credits": {
@@ -581,7 +581,7 @@
       "recommends": [],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -594,8 +594,8 @@
     {
       "id": "gm4_crossbow_cartridges",
       "name": "Crossbow Cartridges",
-      "version": "1.10.1",
-      "hash": "0837b73441dfa92ea5ec3ae81bb9bdf81f1a5aaf",
+      "version": "1.11.0",
+      "hash": "2f89645ed7b7dc80be4aa5e12cfdf7f1a62b3cd1",
       "video_link": "https://www.youtube.com/watch?v=XJiGvX7l-pI",
       "wiki_link": "https://wiki.gm4.co/wiki/Crossbow_Cartridges",
       "credits": {
@@ -612,7 +612,7 @@
       "recommends": [],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -625,8 +625,8 @@
     {
       "id": "gm4_dangerous_dungeons",
       "name": "Dangerous Dungeons",
-      "version": "2.7.1",
-      "hash": "5f1b9937898a5120b567fba7bf284ab35c36f38e",
+      "version": "2.8.0",
+      "hash": "3193db51cf13537a4c458445e55164ce7b817b4c",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Orbis/Dangerous_Dungeons",
       "credits": {
@@ -648,7 +648,7 @@
       ],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -661,8 +661,8 @@
     {
       "id": "gm4_desire_lines",
       "name": "Desire Lines",
-      "version": "1.8.2",
-      "hash": "3ba533259df6c085aca38fe76c5e6f527e953614",
+      "version": "1.9.0",
+      "hash": "ef055a82e3f586bd1abc8708c16c933b573f7a53",
       "video_link": "https://www.youtube.com/watch?v=wmGaatfekfs",
       "wiki_link": "https://wiki.gm4.co/wiki/Desire_Lines",
       "credits": {
@@ -686,7 +686,7 @@
       ],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -699,8 +699,8 @@
     {
       "id": "gm4_disassemblers",
       "name": "Disassemblers",
-      "version": "2.7.2",
-      "hash": "9bed5e447fdf6c690beb69a31bffb9983ba28143",
+      "version": "2.8.0",
+      "hash": "5d3cb7716c4659b2ea4065df1414d01fb100ec34",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Disassemblers",
       "credits": {
@@ -736,7 +736,7 @@
       ],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -749,8 +749,8 @@
     {
       "id": "gm4_display_frames",
       "name": "Display Frames",
-      "version": "1.8.2",
-      "hash": "c763b22ead139e13aec8c091c2a678949640913b",
+      "version": "1.9.0",
+      "hash": "feff10f6b60a97675757445578e233dce959f811",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Display_Frames",
       "credits": {
@@ -771,7 +771,7 @@
       ],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -784,8 +784,8 @@
     {
       "id": "gm4_double_doors",
       "name": "Double Doors",
-      "version": "1.5.1",
-      "hash": "8d83c3c6c3e5f426dad6a62386180e9ffaa9a820",
+      "version": "1.6.0",
+      "hash": "ff0b9cfbec8d0d4c140c9d35726c91035c496e7d",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Double_Doors",
       "credits": {
@@ -801,7 +801,7 @@
       "recommends": [],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -814,8 +814,8 @@
     {
       "id": "gm4_dripleaf_filters",
       "name": "Dripleaf Filters",
-      "version": "1.7.1",
-      "hash": "16591578150cef451b1df8de02e55df353ecba51",
+      "version": "1.8.0",
+      "hash": "5ba48b93a4ccea31a5d03cd673a19c159fc7156d",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Dripleaf_Filters",
       "credits": {
@@ -833,7 +833,7 @@
       ],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -846,8 +846,8 @@
     {
       "id": "gm4_dripleaf_launchers",
       "name": "Dripleaf Launchers",
-      "version": "1.6.1",
-      "hash": "d2176a56dfb497ac04cd2c865c03db77994faa68",
+      "version": "1.7.0",
+      "hash": "775cd819d5116cbde71db783d427c16d532c26c0",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Dripleaf_Launchers",
       "credits": {
@@ -863,7 +863,7 @@
       "recommends": [],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -876,8 +876,8 @@
     {
       "id": "gm4_end_fishing",
       "name": "End Fishing",
-      "version": "1.8.1",
-      "hash": "cb68b86053c3e01c4fc921e133b09b7ec7d5bd16",
+      "version": "1.9.0",
+      "hash": "e6fb2b2d46bb3c85566be203ec93dd09421d4ebd",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/End_Fishing",
       "credits": {
@@ -897,7 +897,7 @@
       ],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -910,8 +910,8 @@
     {
       "id": "gm4_ender_hoppers",
       "name": "Ender Hoppers",
-      "version": "1.10.2",
-      "hash": "8fdac7df32be4d079a66f6a0fbc00c3292eda33f",
+      "version": "1.11.0",
+      "hash": "8c749afee0907818b6d99344e87ce0382d577045",
       "video_link": "https://www.youtube.com/watch?v=wrwg4BDgEGU",
       "wiki_link": "https://wiki.gm4.co/wiki/Ender_Hoppers",
       "credits": {
@@ -946,7 +946,7 @@
       ],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -959,8 +959,8 @@
     {
       "id": "gm4_fulcio_shamir",
       "name": "Fulcio Shamir",
-      "version": "1.7.2",
-      "hash": "7ca27596b6562e699552ffc52a149c4300f94551",
+      "version": "1.8.0",
+      "hash": "3205bff9d99f7136e293b8248e6ff14f3db5bf1d",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Metallurgy/Fulcio_Shamir",
       "credits": {
@@ -979,7 +979,7 @@
       "recommends": [],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -992,8 +992,8 @@
     {
       "id": "gm4_gilded_gateways",
       "name": "Gilded Gateways",
-      "version": "1.0.1",
-      "hash": "4bdbd6436a8dde8573bc30959e1e22af18ebc0c9",
+      "version": "1.1.0",
+      "hash": "70e5aaeecd1f6059c3f0e0eb9cb5e1e2f5562358",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Gilded_Gateways",
       "credits": {
@@ -1010,7 +1010,7 @@
       "recommends": [],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -1023,8 +1023,8 @@
     {
       "id": "gm4_guidebook",
       "name": "Guidebook",
-      "version": "3.4.2",
-      "hash": "21860145bf56a69a80251a75ea8f83c10acd1e5c",
+      "version": "3.5.0",
+      "hash": "fab10a5283dc07d05074075ac7724a394a4b23a5",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Guidebook",
       "credits": {
@@ -1043,7 +1043,7 @@
       ],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": "Experimental Module! Features may be added or removed without an easy upgrade path. You may encounter unintentional behaviour.",
@@ -1056,8 +1056,8 @@
     {
       "id": "gm4_holographic_tags",
       "name": "Holographic Tags",
-      "version": "1.7.1",
-      "hash": "be9b49c74ad1f58e03b03a71f56926d870860202",
+      "version": "1.8.0",
+      "hash": "ebc2aaa3cdd907d8594f284535cbd5a17015bd05",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Holographic_Tags",
       "credits": {
@@ -1079,7 +1079,7 @@
       "recommends": [],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -1092,8 +1092,8 @@
     {
       "id": "gm4_horsemanship",
       "name": "Horsemanship",
-      "version": "1.1.2",
-      "hash": "0bb8cf173ce160326b3ab81e5eba7832e99c2a7c",
+      "version": "1.2.0",
+      "hash": "6e54254bce9f7b09086cfb20ac3193cebe84363a",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Horsemanship",
       "credits": {
@@ -1109,7 +1109,7 @@
       "recommends": [],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": "Usage of the Gamemode 4 Resource Pack is highly recommended.",
@@ -1122,8 +1122,8 @@
     {
       "id": "gm4_iacio_shamir",
       "name": "Iacio Shamir",
-      "version": "1.7.2",
-      "hash": "b3586c8d9173b741ea579b67efc42b2b75696d41",
+      "version": "1.8.0",
+      "hash": "50c0805fa3086c39fcec75bf10edaab97101144d",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Metallurgy/Iacio_Shamir",
       "credits": {
@@ -1141,7 +1141,7 @@
       "recommends": [],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -1154,8 +1154,8 @@
     {
       "id": "gm4_ink_spitting_squid",
       "name": "Ink Spitting Squid",
-      "version": "1.8.1",
-      "hash": "fdda4ce0a9d9001d939ada0a4ed4f5f1e35e6ef7",
+      "version": "1.9.0",
+      "hash": "abb2c7b090732f4139fb7b788ebdd786fb0514b4",
       "video_link": "https://www.youtube.com/watch?v=68LMYEhueZ0",
       "wiki_link": "https://wiki.gm4.co/wiki/Ink_Spitting_Squid",
       "credits": {
@@ -1174,7 +1174,7 @@
       "recommends": [],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -1187,8 +1187,8 @@
     {
       "id": "gm4_lavish_livestock",
       "name": "Lavish Livestock",
-      "version": "1.2.1",
-      "hash": "1dc124d74fa4d26c5e65f0a6378a0809cb32954f",
+      "version": "1.3.0",
+      "hash": "493dccf27aabdf35d43f47d5a18e9b9facf5776a",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Lavish_Livestock",
       "credits": {
@@ -1207,7 +1207,7 @@
       ],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -1220,8 +1220,8 @@
     {
       "id": "gm4_lightning_in_a_bottle",
       "name": "Lightning in a Bottle",
-      "version": "1.10.2",
-      "hash": "701adc434549000847302e1f91c02ae59db55154",
+      "version": "1.11.0",
+      "hash": "f29ccbf301bae4c6dcb372794dc268426b2d9305",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Lightning_in_a_Bottle",
       "credits": {
@@ -1244,7 +1244,7 @@
       ],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": "Brewing Stands may need to be broken and replaced to be able to craft Lightning in a Bottle when the module is first installed.",
@@ -1257,8 +1257,8 @@
     {
       "id": "gm4_liquid_minecarts",
       "name": "Liquid Minecarts",
-      "version": "1.10.2",
-      "hash": "25efe1841bce60d5d0f09894d9868c651f8c8deb",
+      "version": "1.11.0",
+      "hash": "47b3782a9ddd519b16b5a67b89699a7ec7f996db",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Liquid_Tanks/Liquid_Minecarts",
       "credits": {
@@ -1282,7 +1282,7 @@
       ],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -1295,8 +1295,8 @@
     {
       "id": "gm4_liquid_tanks",
       "name": "Liquid Tanks",
-      "version": "3.2.2",
-      "hash": "515942873ddb73d15321c6ff214360d7301f8446",
+      "version": "3.3.0",
+      "hash": "ed01634077f9c04597581009444390670e87e3ed",
       "video_link": "https://www.youtube.com/watch?v=qa9lcbii1BE",
       "wiki_link": "https://wiki.gm4.co/wiki/Liquid_Tanks",
       "credits": {
@@ -1326,7 +1326,7 @@
       ],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -1339,8 +1339,8 @@
     {
       "id": "gm4_live_catch",
       "name": "Live Catch",
-      "version": "1.7.1",
-      "hash": "e7d565866e7d6c210f36bea7342648c0fe7d66bb",
+      "version": "1.8.0",
+      "hash": "fe624625000afa4bd6656773f2be04585305e22d",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Live_Catch",
       "credits": {
@@ -1359,7 +1359,7 @@
       ],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -1374,8 +1374,8 @@
     {
       "id": "gm4_lively_lily_pads",
       "name": "Lively Lily Pads",
-      "version": "3.4.1",
-      "hash": "f284ac774650cd28474c64a719f80136942c03ab",
+      "version": "3.5.0",
+      "hash": "d068f8c1b177d44e31707a55a7761f1a8bd07790",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Lively_Lily_Pads",
       "credits": {
@@ -1393,7 +1393,7 @@
       ],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -1412,8 +1412,8 @@
     {
       "id": "gm4_lumos_shamir",
       "name": "Lumos Shamir",
-      "version": "1.7.2",
-      "hash": "054f5bb4721da30955826c7c2f6fdc1999f16c18",
+      "version": "1.8.0",
+      "hash": "e1c863d199370bc8fd0fb0312047dc55176859b9",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Metallurgy/Lumos_Shamir",
       "credits": {
@@ -1435,7 +1435,7 @@
       "recommends": [],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -1448,8 +1448,8 @@
     {
       "id": "gm4_mending_tanks",
       "name": "Mending Tanks",
-      "version": "1.8.2",
-      "hash": "c4b807c9665b645ebb456f3693a3c6154032db53",
+      "version": "1.9.0",
+      "hash": "901d9de95fa0c1833dfa1c4b907d2d646f5ddc50",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Liquid_Tanks/Mending_Tanks",
       "credits": {
@@ -1467,7 +1467,7 @@
       "recommends": [],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -1480,8 +1480,8 @@
     {
       "id": "gm4_metallurgy",
       "name": "Metallurgy",
-      "version": "1.9.1",
-      "hash": "28dcbc3aecaba7ebe01259239f8993e0b9d88c22",
+      "version": "1.10.0",
+      "hash": "1dad7e5bbb63dc0c57343b4e88847c91e7ed019b",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Metallurgy",
       "credits": {
@@ -1519,7 +1519,7 @@
       ],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": "Modifies the stone block loot table. May cause incompatibilities with Datapacks that also modify this loot table.",
@@ -1545,8 +1545,8 @@
     {
       "id": "gm4_midnight_menaces",
       "name": "Midnight Menaces",
-      "version": "1.8.1",
-      "hash": "3406a87a3fa05b9514751940fd1901dee332279c",
+      "version": "1.9.0",
+      "hash": "669b907f6f75ae315566b6abd357c2d2d9437dce",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Mysterious_Midnights/Midnight_Menaces",
       "credits": {
@@ -1564,7 +1564,7 @@
       "recommends": [],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -1577,8 +1577,8 @@
     {
       "id": "gm4_monsters_unbound",
       "name": "Monsters Unbound",
-      "version": "1.3.2",
-      "hash": "e03e95e51191605fb8695e6e50a785d8b67bb45c",
+      "version": "1.4.0",
+      "hash": "fa590ab72e2ac16f090fb5cb6e6291b4b2476ef5",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Monsters_Unbound",
       "credits": {
@@ -1600,7 +1600,7 @@
       ],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -1613,8 +1613,8 @@
     {
       "id": "gm4_mysterious_midnights",
       "name": "Mysterious Midnights",
-      "version": "1.9.2",
-      "hash": "a47fc022c7add703cc5dea3dd08a04bb688b021f",
+      "version": "1.10.0",
+      "hash": "5e0fe12c0a8a91ee322839600bb8140f4b18674c",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Mysterious_Midnights",
       "credits": {
@@ -1636,7 +1636,7 @@
       ],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -1649,8 +1649,8 @@
     {
       "id": "gm4_note_block_interface",
       "name": "Note Block Interface",
-      "version": "1.7.1",
-      "hash": "da869898a9d3fd3197d9a01142b36a3449cd69f4",
+      "version": "1.8.0",
+      "hash": "47547a8027c37dfcc7da23ef305b26983b5cfe63",
       "video_link": "https://www.youtube.com/watch?v=Kqrdy-8-sb8",
       "wiki_link": "https://wiki.gm4.co/wiki/Note_Block_Interface",
       "credits": {
@@ -1669,7 +1669,7 @@
       "recommends": [],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -1682,8 +1682,8 @@
     {
       "id": "gm4_orb_of_ankou",
       "name": "Orb of Ankou",
-      "version": "1.10.4",
-      "hash": "32d96aa3e0d130f532e6961181fd96f2b169c9cf",
+      "version": "1.11.0",
+      "hash": "c2e26809c47a1642acb07570ddb01c4bfb65dbf1",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Orb_of_Ankou",
       "credits": {
@@ -1701,7 +1701,7 @@
       "recommends": [],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -1714,8 +1714,8 @@
     {
       "id": "gm4_particles_pack",
       "name": "Particles Pack",
-      "version": "1.9.1",
-      "hash": "49349c00ae3e7dd4e256cbf3e5e4f5f53c9f7c69",
+      "version": "1.10.0",
+      "hash": "48fee7d0da55448916b729016fe1c04f8057d9aa",
       "video_link": "https://www.youtube.com/watch?v=ZBqmGpAXqmw&t=238s",
       "wiki_link": "https://wiki.gm4.co/wiki/Particles_Pack",
       "credits": {
@@ -1739,7 +1739,7 @@
       ],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -1752,8 +1752,8 @@
     {
       "id": "gm4_percurro_shamir",
       "name": "Percurro Shamir",
-      "version": "1.7.2",
-      "hash": "b1e3d03d68834b30b88202e412456786abe4f816",
+      "version": "1.8.0",
+      "hash": "89a884393a4cbdc0ba6bd0fab3c05ac01d13a626",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Metallurgy/Percurro_Shamir",
       "credits": {
@@ -1771,7 +1771,7 @@
       "recommends": [],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -1784,8 +1784,8 @@
     {
       "id": "gm4_phantom_scarecrows",
       "name": "Phantom Scarecrows",
-      "version": "1.7.1",
-      "hash": "475b20536ced49e031051486d6aa40278803b22f",
+      "version": "1.8.0",
+      "hash": "c0cda939951b699399526f59a41272a4fb5fa461",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Phantom_Scarecrows",
       "credits": {
@@ -1804,7 +1804,7 @@
       "recommends": [],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -1817,8 +1817,8 @@
     {
       "id": "gm4_pig_tractors",
       "name": "Pig Tractors",
-      "version": "1.11.0",
-      "hash": "2f292b97dd6fff07419c705b1f6613ccc5e1c2bc",
+      "version": "1.12.0",
+      "hash": "fb0e423b4da953bddacd4ce0fba7891414e5c50e",
       "video_link": "https://www.youtube.com/watch?v=7i0WFHUfBXs",
       "wiki_link": "https://wiki.gm4.co/wiki/Pig_Tractors",
       "credits": {
@@ -1837,7 +1837,7 @@
       "recommends": [],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -1850,8 +1850,8 @@
     {
       "id": "gm4_podzol_rooting_soil",
       "name": "Podzol Rooting Soil",
-      "version": "1.8.1",
-      "hash": "e2b76d1a4d1b34c5e4e0e190647c2a6c2e77b60c",
+      "version": "1.9.0",
+      "hash": "c62262693832bad5f6d802c0a1ee1576cac67c29",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Podzol_Rooting_Soil",
       "credits": {
@@ -1870,7 +1870,7 @@
       "recommends": [],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -1883,8 +1883,8 @@
     {
       "id": "gm4_potion_liquids",
       "name": "Potion Liquids",
-      "version": "1.11.1",
-      "hash": "83d3aa288c30881704c0796b21826e6109877c74",
+      "version": "1.12.0",
+      "hash": "ddc5aa27e292e13603995e329a9b726be2430383",
       "video_link": "https://www.youtube.com/watch?v=qa9lcbii1BE",
       "wiki_link": "https://wiki.gm4.co/wiki/Liquid_Tanks/Potion_Liquids",
       "credits": {
@@ -1908,7 +1908,7 @@
       "recommends": [],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -1921,8 +1921,8 @@
     {
       "id": "gm4_reeling_rods",
       "name": "Reeling Rods",
-      "version": "1.3.0",
-      "hash": "4600904b99e1cc3b97f12506ec57a1cbd3ce0046",
+      "version": "1.4.0",
+      "hash": "31aec8d7407656efeabec433e06298b853e6f89d",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Reeling_Rods",
       "credits": {
@@ -1942,7 +1942,7 @@
       ],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -1959,8 +1959,8 @@
     {
       "id": "gm4_rope_ladders",
       "name": "Rope Ladders",
-      "version": "1.7.1",
-      "hash": "35044d5977db9cf690515bac6bc34b2eed865f34",
+      "version": "1.8.0",
+      "hash": "3503b825aa60216fd24bb7826080353568c893d5",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Rope_Ladders",
       "credits": {
@@ -1979,7 +1979,7 @@
       "recommends": [],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -1992,8 +1992,8 @@
     {
       "id": "gm4_scuba_gear",
       "name": "SCUBA Gear",
-      "version": "2.2.1",
-      "hash": "162ff31ad490fe8a84d4c7f357e1fd0acc9844c7",
+      "version": "2.3.0",
+      "hash": "f71537a350c01321d322af0620dc2d4723e328ad",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/SCUBA_Gear",
       "credits": {
@@ -2017,7 +2017,7 @@
       ],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": "This data pack requires you to use the Gamemode 4 resource pack! Restart the server/world after adding this data pack!",
@@ -2030,8 +2030,8 @@
     {
       "id": "gm4_shapeless_portals",
       "name": "Shapeless Portals",
-      "version": "1.5.1",
-      "hash": "72a169e086e4d880fecf4fff7564de5827480299",
+      "version": "1.6.0",
+      "hash": "60375a903ba2d1669339e4faa7774601dd839897",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Shapeless_Portals",
       "credits": {
@@ -2047,7 +2047,7 @@
       "recommends": [],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -2060,8 +2060,8 @@
     {
       "id": "gm4_shroomites",
       "name": "Shroomites",
-      "version": "1.8.1",
-      "hash": "82053724529511c3b05327ceeb2f566adfd3213f",
+      "version": "1.9.0",
+      "hash": "142a93ba11a0b7eb8c973c576c968a7f40184d65",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Shroomites",
       "credits": {
@@ -2079,7 +2079,7 @@
       "recommends": [],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -2092,8 +2092,8 @@
     {
       "id": "gm4_smelteries",
       "name": "Smelteries",
-      "version": "1.10.2",
-      "hash": "84a214e00ddf8c798a6af991f0118c4763a3953e",
+      "version": "1.11.0",
+      "hash": "e1621e17576ce2ba0657d2591ca63cd7de973d74",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/smelteries",
       "credits": {
@@ -2120,7 +2120,7 @@
       "recommends": [],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -2133,8 +2133,8 @@
     {
       "id": "gm4_soul_glass",
       "name": "Soul Glass",
-      "version": "1.8.2",
-      "hash": "cbff3c0ec3978d3eafc6869dfddceac2d236fac0",
+      "version": "1.9.0",
+      "hash": "f9a13c0470f1cae709b031718fe83cfdfd14433e",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Soul_Glass",
       "credits": {
@@ -2152,7 +2152,7 @@
       "recommends": [],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": "On versions <1.21, Blast Furnaces may need to be broken and replaced to be able to craft Soul Glass when the module is first installed.",
@@ -2165,8 +2165,8 @@
     {
       "id": "gm4_spawner_minecarts",
       "name": "Spawner Minecarts",
-      "version": "3.2.1",
-      "hash": "8d73f4e96af19f16486ec9b20559b6ddc1923401",
+      "version": "3.3.0",
+      "hash": "6290777d83754c8c69ef8e0e85b746d1030e1048",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Spawner_Minecarts",
       "credits": {
@@ -2184,7 +2184,7 @@
       "recommends": [],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -2197,8 +2197,8 @@
     {
       "id": "gm4_speed_paths",
       "name": "Speed Paths",
-      "version": "1.8.1",
-      "hash": "93e350e52e7776246c39637d80f8fded7d59b961",
+      "version": "1.9.0",
+      "hash": "a31ea02e9ab79e7add31e23565d6c8f2ef8a29de",
       "video_link": "https://www.youtube.com/watch?v=99VFSW1ORzU",
       "wiki_link": "https://wiki.gm4.co/wiki/Speed_Paths",
       "credits": {
@@ -2218,7 +2218,7 @@
       "recommends": [],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -2231,8 +2231,8 @@
     {
       "id": "gm4_standard_crafting",
       "name": "Standard Crafting",
-      "version": "2.1.1",
-      "hash": "0b64881972ca62d31be99185094600941c287c9c",
+      "version": "2.2.0",
+      "hash": "000a402fefa18baf4927ff7e4a9aacb6ba690cf9",
       "video_link": "https://www.youtube.com/watch?v=_GekIoefncg",
       "wiki_link": "https://wiki.gm4.co/wiki/Standard_Crafting",
       "credits": {
@@ -2252,7 +2252,7 @@
       "recommends": [],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -2265,8 +2265,8 @@
     {
       "id": "gm4_sunken_treasure",
       "name": "Sunken Treasure",
-      "version": "1.9.2",
-      "hash": "57bcc3d61e891d41f06436120002995670733cd4",
+      "version": "1.10.0",
+      "hash": "86fef6c62936f5840793d70970db58f484a5514f",
       "video_link": "https://www.youtube.com/watch?v=VV7ZIyIzKV0",
       "wiki_link": "https://wiki.gm4.co/wiki/Sunken_Treasure",
       "credits": {
@@ -2290,7 +2290,7 @@
       ],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -2303,8 +2303,8 @@
     {
       "id": "gm4_survival_refightalized",
       "name": "Survival Refightalized",
-      "version": "1.3.2",
-      "hash": "840baeb04c64caa843ac9f4dcdf61f5baeb4b105",
+      "version": "1.4.0",
+      "hash": "79c0377d238750ae8f32ef04fef9ff6d5da450d8",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Survival_Refightalized",
       "credits": {
@@ -2322,7 +2322,7 @@
       ],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -2335,8 +2335,8 @@
     {
       "id": "gm4_sweethearts",
       "name": "Sweethearts",
-      "version": "1.8.1",
-      "hash": "aade666cbaa5013227b7a2b7632eb46c25693cec",
+      "version": "1.9.0",
+      "hash": "9f3ed5d72484a8f1c544a18414579bc131a0637d",
       "video_link": "https://www.youtube.com/watch?v=mcopNZzY2dA",
       "wiki_link": "https://wiki.gm4.co/wiki/Sweethearts",
       "credits": {
@@ -2356,7 +2356,7 @@
       "recommends": [],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -2369,8 +2369,8 @@
     {
       "id": "gm4_teleportation_anchors",
       "name": "Teleportation Anchors",
-      "version": "1.8.2",
-      "hash": "49b24c63ffb98508546d93972454e9b94311e629",
+      "version": "1.9.0",
+      "hash": "ad38fffb50171c36b96e0e85d12d7ebdbeea9753",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Teleportation_Anchors",
       "credits": {
@@ -2392,7 +2392,7 @@
       ],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -2405,8 +2405,8 @@
     {
       "id": "gm4_tower_structures",
       "name": "Tower Structures",
-      "version": "3.7.1",
-      "hash": "ba0d55122579d5bbecda9c098b40a9eb471d5848",
+      "version": "3.8.0",
+      "hash": "ce3d4405c8a89a1b201b7df42574447ad8d79bfb",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Orbis/Tower_Structures",
       "credits": {
@@ -2428,7 +2428,7 @@
       ],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -2441,8 +2441,8 @@
     {
       "id": "gm4_towering_trees",
       "name": "Towering Trees",
-      "version": "1.2.3",
-      "hash": "9e1e929be2fcc195049b921637d7caaffc6b9431",
+      "version": "1.3.0",
+      "hash": "363ac6c3b22830daf3d7a1ae7a15a093e9344d6e",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Towering_Trees",
       "credits": {
@@ -2468,7 +2468,7 @@
       ],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -2481,8 +2481,8 @@
     {
       "id": "gm4_tunnel_bores",
       "name": "Tunnel Bores",
-      "version": "1.8.2",
-      "hash": "251362be9c6d1c510eae26b34519e721acd744cc",
+      "version": "1.9.0",
+      "hash": "88d8d21a3e83612e2eff21a33645e08092765272",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Tunnel_Bores",
       "credits": {
@@ -2505,7 +2505,7 @@
       ],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -2518,8 +2518,8 @@
     {
       "id": "gm4_undead_players",
       "name": "Undead Players",
-      "version": "1.9.1",
-      "hash": "8e24e227b37fe8a8157d9fe80538de8465d96a17",
+      "version": "1.10.0",
+      "hash": "a71aa03202364fb1e7adba24d46fe2639ebbedd5",
       "video_link": "https://www.youtube.com/watch?v=dD8nChP8t9A",
       "wiki_link": "https://wiki.gm4.co/wiki/Undead_Players",
       "credits": {
@@ -2538,7 +2538,7 @@
       "recommends": [],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": "Modifies items right after a player died, and might fight over those items with other Datapacks that do the same.",
@@ -2551,8 +2551,8 @@
     {
       "id": "gm4_vecto_shamir",
       "name": "Vecto Shamir",
-      "version": "1.8.2",
-      "hash": "ccb3e9d9c996caa0a207c991ae3fa0859be35762",
+      "version": "1.9.0",
+      "hash": "312b51ababc26151bd2cee27ed003cb9e5c39e5e",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Metallurgy/Vecto_Shamir",
       "credits": {
@@ -2570,7 +2570,7 @@
       "recommends": [],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -2583,8 +2583,8 @@
     {
       "id": "gm4_vertical_rails",
       "name": "Vertical Rails",
-      "version": "1.8.1",
-      "hash": "3c6ed456740e8a4dddaed98ffab91205f17d308b",
+      "version": "1.9.0",
+      "hash": "06c6c8b4c7de5e6066483b5b97f28c39ea1220a2",
       "video_link": "https://www.youtube.com/watch?v=LJoN7CmJL4Q",
       "wiki_link": "https://wiki.gm4.co/wiki/Vertical_Rails",
       "credits": {
@@ -2605,7 +2605,7 @@
       "recommends": [],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -2618,8 +2618,8 @@
     {
       "id": "gm4_vigere_shamir",
       "name": "Vigere Shamir",
-      "version": "1.7.2",
-      "hash": "06d5ae03f22a1ef1919f44c6371ee750677b92a7",
+      "version": "1.8.0",
+      "hash": "5156866b89f74f6dd3d40d4c6d16a5926d8ce746",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Metallurgy/Vigere_Shamir",
       "credits": {
@@ -2638,7 +2638,7 @@
       "recommends": [],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -2651,8 +2651,8 @@
     {
       "id": "gm4_washing_tanks",
       "name": "Washing Tanks",
-      "version": "1.7.1",
-      "hash": "08c3b52ff6d824e372ed2b06b905574a31d67eec",
+      "version": "1.8.0",
+      "hash": "f4b73c3e161b49676c4c3f481c75447d443ab45f",
       "video_link": "",
       "wiki_link": "https://wiki.gm4.co/wiki/Liquid_Tanks/Washing_Tanks",
       "credits": {
@@ -2671,7 +2671,7 @@
       "recommends": [],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -2684,8 +2684,8 @@
     {
       "id": "gm4_weighted_armour",
       "name": "Weighted Armour",
-      "version": "1.10.2",
-      "hash": "b3bb8d03d32a15c7b1d19510b0ad1c9fff06b59b",
+      "version": "1.11.0",
+      "hash": "6f2990ac89366d9cfaf7b1876046fd7029c13629",
       "video_link": "https://www.youtube.com/watch?v=rVRSXTGQPbg",
       "wiki_link": "https://wiki.gm4.co/wiki/Weighted_Armour",
       "credits": {
@@ -2701,7 +2701,7 @@
       "recommends": [],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -2714,8 +2714,8 @@
     {
       "id": "gm4_zauber_cauldrons",
       "name": "Zauber Cauldrons",
-      "version": "2.1.2",
-      "hash": "b2bfcf479fd949a9973ebb763e2ee680cfd9de14",
+      "version": "2.2.0",
+      "hash": "cb8b7a14ca6bb168daf7608aeb55047bdea7356a",
       "video_link": "https://www.youtube.com/watch?v=Io1JTFUzyrc",
       "wiki_link": "https://wiki.gm4.co/wiki/Zauber_Cauldrons",
       "credits": {
@@ -2744,7 +2744,7 @@
       ],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -2757,8 +2757,8 @@
     {
       "id": "gm4_zauber_liquids",
       "name": "Zauber Liquids",
-      "version": "1.9.13",
-      "hash": "6e8acdfac90d98b86b1a4941596083a58e977c8e",
+      "version": "1.9.14",
+      "hash": "647acca18ff4c3afffd38bdb948833fb0e68bb77",
       "video_link": "https://www.youtube.com/watch?v=qa9lcbii1BE",
       "wiki_link": "https://wiki.gm4.co/wiki/Liquid_Tanks/Zauber_Liquids",
       "credits": {
@@ -2796,8 +2796,8 @@
     {
       "id": "gm4_ziprails",
       "name": "Ziprails",
-      "version": "1.8.1",
-      "hash": "594e6bdc4ec5ea553423c48d5e022fb686b2a3dc",
+      "version": "1.9.0",
+      "hash": "de6f8fbe98fa6b1519fd416ca4583fdd6a506811",
       "video_link": "https://www.youtube.com/watch?v=QA7a5q2kVcg",
       "wiki_link": "https://wiki.gm4.co/wiki/Ziprails",
       "credits": {
@@ -2817,7 +2817,7 @@
       ],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -2830,8 +2830,8 @@
     {
       "id": "gm4_resource_pack",
       "name": "Resource Pack",
-      "version": "1.5.14",
-      "hash": "fcd00ed22c0394ff0afd7aa2ba19b1e7c2f60c3f",
+      "version": "1.5.15",
+      "hash": "b079118e6499634b540d201b433f4b77f4c7a1b9",
       "video_link": "",
       "wiki_link": "",
       "credits": {
@@ -2854,7 +2854,7 @@
       "recommends": [],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": false,
       "important_note": null,
@@ -2869,8 +2869,8 @@
     "lib_forceload": {
       "id": "gm4_forceload",
       "name": "Gamemode 4 Forceload",
-      "version": "1.7.2",
-      "hash": "0ca02c8bb1ddda3ae0fc1547545eb82e97646c1e",
+      "version": "1.8.0",
+      "hash": "ec63c3c72e3b462559fce40870be2bdaf9536e4a",
       "video_link": "",
       "wiki_link": "",
       "credits": {
@@ -2883,7 +2883,7 @@
       "recommends": [],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": true,
       "important_note": null,
@@ -2896,8 +2896,8 @@
     "lib_hooked_entity": {
       "id": "gm4_hooked_entity",
       "name": "Gamemode 4 Hooked Entity Selection",
-      "version": "1.1.1",
-      "hash": "6d0de903e3cb856db9d96cfb6131312de64f4d6a",
+      "version": "1.2.0",
+      "hash": "3c4f8d1c3c10e3d2e407ab878b00a9947fa64ed9",
       "video_link": "",
       "wiki_link": "",
       "credits": {
@@ -2910,7 +2910,7 @@
       "recommends": [],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": true,
       "important_note": null,
@@ -2923,8 +2923,8 @@
     "lib_lore": {
       "id": "gm4_lore",
       "name": "Gamemode 4 Lore",
-      "version": "1.5.1",
-      "hash": "aebb4647b4ab901fb793abd3bd389c7e8941bb25",
+      "version": "1.6.0",
+      "hash": "efaffc6177361682a25a035e95c09a3c75548ee9",
       "video_link": "",
       "wiki_link": "",
       "credits": {
@@ -2937,7 +2937,7 @@
       "recommends": [],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": true,
       "important_note": null,
@@ -2950,8 +2950,8 @@
     "lib_machines": {
       "id": "gm4_machines",
       "name": "Gamemode 4 Machines",
-      "version": "1.6.2",
-      "hash": "fd2958a3a6971ba20942d9a995607331a45d77ad",
+      "version": "1.7.0",
+      "hash": "2611faa2534ce46c0378df131ab4a4a19d865d2d",
       "video_link": "",
       "wiki_link": "",
       "credits": {
@@ -2964,7 +2964,7 @@
       "recommends": [],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": true,
       "important_note": null,
@@ -2977,8 +2977,8 @@
     "lib_player_death": {
       "id": "gm4_player_death",
       "name": "Gamemode 4 Player Death",
-      "version": "1.5.1",
-      "hash": "71545756b47cd1b9ff5b73f1e6278f7019e594c2",
+      "version": "1.6.0",
+      "hash": "af684b924602904c7387385c284bc52f0cabbe3b",
       "video_link": "",
       "wiki_link": "",
       "credits": {
@@ -2991,7 +2991,7 @@
       "recommends": [],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": true,
       "important_note": null,
@@ -3004,8 +3004,8 @@
     "lib_player_motion": {
       "id": "gm4_player_motion",
       "name": "Gamemode 4 Player Motion",
-      "version": "1.3.1",
-      "hash": "5b37cf210899a138186c6d33df52a75ebbd02474",
+      "version": "1.4.0",
+      "hash": "110108afed76cb9e58c7c84d04eddde70e742562",
       "video_link": "",
       "wiki_link": "",
       "credits": {
@@ -3021,7 +3021,7 @@
       "recommends": [],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": true,
       "important_note": null,
@@ -3034,8 +3034,8 @@
     "lib_potion_tracking": {
       "id": "gm4_potion_tracking",
       "name": "Gamemode 4 Potion Tracking",
-      "version": "1.5.2",
-      "hash": "5a915d4bb496b76afadebeca643622e3c4bbce56",
+      "version": "1.6.0",
+      "hash": "c63061a774ecd7ffbebecb61f4f032ea1fe48f6c",
       "video_link": "",
       "wiki_link": "",
       "credits": {
@@ -3048,7 +3048,7 @@
       "recommends": [],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": true,
       "important_note": null,
@@ -3061,8 +3061,8 @@
     "lib_trees": {
       "id": "gm4_trees",
       "name": "Gamemode 4 Trees",
-      "version": "1.6.2",
-      "hash": "766d412ec8b6ea142540c5b1831166e0d0ed8e14",
+      "version": "1.7.0",
+      "hash": "3cec0846ae423aee5d4028dd825953f7f1542089",
       "video_link": "",
       "wiki_link": "",
       "credits": {
@@ -3076,7 +3076,7 @@
       "recommends": [],
       "sponsor": null,
       "minecraft": [
-        "26.3"
+        "26.4"
       ],
       "hidden": true,
       "important_note": null,
