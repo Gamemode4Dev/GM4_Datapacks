@@ -1,6 +1,6 @@
 id: gm4_live_catch
 name: Live Catch
-version: 1.7.X
+version: 1.8.X
 
 data_pack:
   load: .

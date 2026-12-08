@@ -1,6 +1,6 @@
 id: gm4_potion_liquids
 name: Potion Liquids
-version: 1.11.X
+version: 1.12.X
 
 data_pack:
   load: .
@@ -20,7 +20,7 @@ meta:
   gm4:
     versioning:
       required:
-        gm4_liquid_tanks: 3.2.0
+        gm4_liquid_tanks: 3.3.0
     model_data:
       - item: potion
         reference: gui/advancement/potion_liquids
