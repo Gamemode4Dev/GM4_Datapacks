@@ -1,6 +1,6 @@
 id: gm4_apple_trees
 name: Apple Trees
-version: 2.7.X
+version: 2.8.X
 
 require:
   - bolt
@@ -19,7 +19,7 @@ meta:
   gm4:
     versioning:
       required:
-        lib_trees: 1.6.0
+        lib_trees: 1.7.0
       schedule_loops:
         - main
         - slow_clock

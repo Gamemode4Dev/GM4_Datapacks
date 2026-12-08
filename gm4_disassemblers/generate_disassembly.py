@@ -66,7 +66,7 @@ ITEMS = {
 def beet_default(ctx: Context):
   """Creates a loot table for dropping the 9 result items when disassembling an item."""
   vanilla = ctx.inject(Vanilla)
-  vanilla.minecraft_version = '26.3'
+  vanilla.minecraft_version = '26.4'
   recipes = vanilla.data.recipes
 
   for item, durability in ITEMS.items():

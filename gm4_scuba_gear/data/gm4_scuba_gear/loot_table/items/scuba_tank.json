@@ -38,6 +38,7 @@
               "!minecraft:enchantable": {},
               "minecraft:equippable": {
                 "slot": "chest",
+                "equip_sound": "item.armor.equip_generic",
                 "asset_id": "gm4_scuba_gear:scuba"
               },
               "minecraft:max_damage": 192,

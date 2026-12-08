@@ -4,17 +4,79 @@
     "assert": {
       "type": "literal",
       "children": {
+        "biome": {
+          "type": "literal",
+          "children": {
+            "pos": {
+              "type": "argument",
+              "argument": {
+                "type": "minecraft:block_pos"
+              },
+              "children": {
+                "biome": {
+                  "type": "argument",
+                  "argument": {
+                    "type": "minecraft:resource_or_tag",
+                    "registry": "minecraft:worldgen/biome"
+                  },
+                  "executable": true
+                }
+              }
+            }
+          }
+        },
         "block": {
           "type": "literal",
           "children": {
             "pos": {
               "type": "argument",
-              "parser": "minecraft:block_pos",
+              "argument": {
+                "type": "minecraft:block_pos"
+              },
               "children": {
                 "block": {
                   "type": "argument",
-                  "parser": "minecraft:block_predicate",
+                  "argument": {
+                    "type": "minecraft:block_predicate"
+                  },
                   "executable": true
+                }
+              }
+            }
+          }
+        },
+        "blocks": {
+          "type": "literal",
+          "children": {
+            "start": {
+              "type": "argument",
+              "argument": {
+                "type": "minecraft:block_pos"
+              },
+              "children": {
+                "end": {
+                  "type": "argument",
+                  "argument": {
+                    "type": "minecraft:block_pos"
+                  },
+                  "children": {
+                    "destination": {
+                      "type": "argument",
+                      "argument": {
+                        "type": "minecraft:block_pos"
+                      },
+                      "children": {
+                        "all": {
+                          "type": "literal",
+                          "executable": true
+                        },
+                        "masked": {
+                          "type": "literal",
+                          "executable": true
+                        }
+                      }
+                    }
+                  }
                 }
               }
             }
@@ -25,18 +87,17 @@
           "children": {
             "pattern": {
               "type": "argument",
-              "parser": "brigadier:string",
-              "properties": {
-                "type": "phrase"
+              "argument": {
+                "type": "minecraft:quoted_string"
               },
               "executable": true,
               "children": {
-                "receivers": {
+                "players": {
                   "type": "argument",
-                  "parser": "minecraft:entity",
-                  "properties": {
-                    "type": "players",
-                    "amount": "multiple"
+                  "argument": {
+                    "type": "minecraft:entity",
+                    "players_only": true,
+                    "single_result": false
                   },
                   "executable": true
                 }
@@ -50,13 +111,17 @@
             "block": {
               "type": "literal",
               "children": {
-                "sourcePos": {
+                "source": {
                   "type": "argument",
-                  "parser": "minecraft:block_pos",
+                  "argument": {
+                    "type": "minecraft:block_pos"
+                  },
                   "children": {
                     "path": {
                       "type": "argument",
-                      "parser": "minecraft:nbt_path",
+                      "argument": {
+                        "type": "minecraft:nbt_path"
+                      },
                       "executable": true
                     }
                   }
@@ -68,15 +133,17 @@
               "children": {
                 "source": {
                   "type": "argument",
-                  "parser": "minecraft:entity",
-                  "properties": {
-                    "type": "entities",
-                    "amount": "single"
+                  "argument": {
+                    "type": "minecraft:entity",
+                    "players_only": false,
+                    "single_result": true
                   },
                   "children": {
                     "path": {
                       "type": "argument",
-                      "parser": "minecraft:nbt_path",
+                      "argument": {
+                        "type": "minecraft:nbt_path"
+                      },
                       "executable": true
                     }
                   }
@@ -88,16 +155,35 @@
               "children": {
                 "source": {
                   "type": "argument",
-                  "parser": "minecraft:resource_location",
+                  "argument": {
+                    "type": "minecraft:resource_location"
+                  },
                   "children": {
                     "path": {
                       "type": "argument",
-                      "parser": "minecraft:nbt_path",
+                      "argument": {
+                        "type": "minecraft:nbt_path"
+                      },
                       "executable": true
                     }
+                  },
+                  "custom_suggestion": {
+                    "type": "minecraft:ask_server"
                   }
                 }
               }
+            }
+          }
+        },
+        "dimension": {
+          "type": "literal",
+          "children": {
+            "dimension": {
+              "type": "argument",
+              "argument": {
+                "type": "minecraft:dimension"
+              },
+              "executable": true
             }
           }
         },
@@ -106,10 +192,10 @@
           "children": {
             "entities": {
               "type": "argument",
-              "parser": "minecraft:entity",
-              "properties": {
-                "type": "entities",
-                "amount": "multiple"
+              "argument": {
+                "type": "minecraft:entity",
+                "players_only": false,
+                "single_result": false
               },
               "executable": true,
               "children": {
@@ -117,6 +203,21 @@
                   "type": "literal",
                   "executable": true
                 }
+              }
+            }
+          }
+        },
+        "function": {
+          "type": "literal",
+          "children": {
+            "function": {
+              "type": "argument",
+              "argument": {
+                "type": "minecraft:function"
+              },
+              "executable": true,
+              "custom_suggestion": {
+                "type": "minecraft:ask_server"
               }
             }
           }
@@ -129,15 +230,22 @@
               "children": {
                 "pos": {
                   "type": "argument",
-                  "parser": "minecraft:block_pos",
+                  "argument": {
+                    "type": "minecraft:block_pos"
+                  },
                   "children": {
                     "slots": {
                       "type": "argument",
-                      "parser": "minecraft:item_slots",
+                      "argument": {
+                        "type": "minecraft:slot_source",
+                        "context": "minecraft:command_slot_source"
+                      },
                       "children": {
-                        "item_predicate": {
+                        "predicate": {
                           "type": "argument",
-                          "parser": "minecraft:item_predicate",
+                          "argument": {
+                            "type": "minecraft:item_predicate"
+                          },
                           "executable": true
                         }
                       }
@@ -151,19 +259,24 @@
               "children": {
                 "entities": {
                   "type": "argument",
-                  "parser": "minecraft:entity",
-                  "properties": {
-                    "type": "entities",
-                    "amount": "multiple"
+                  "argument": {
+                    "type": "minecraft:entity",
+                    "players_only": false,
+                    "single_result": false
                   },
                   "children": {
                     "slots": {
                       "type": "argument",
-                      "parser": "minecraft:item_slots",
+                      "argument": {
+                        "type": "minecraft:slot_source",
+                        "context": "minecraft:command_slot_source"
+                      },
                       "children": {
-                        "item_predicate": {
+                        "predicate": {
                           "type": "argument",
-                          "parser": "minecraft:item_predicate",
+                          "argument": {
+                            "type": "minecraft:item_predicate"
+                          },
                           "executable": true
                         }
                       }
@@ -174,20 +287,94 @@
             }
           }
         },
+        "loaded": {
+          "type": "literal",
+          "children": {
+            "pos": {
+              "type": "argument",
+              "argument": {
+                "type": "minecraft:block_pos"
+              },
+              "executable": true
+            }
+          }
+        },
         "not": {
           "type": "literal",
           "children": {
+            "biome": {
+              "type": "literal",
+              "children": {
+                "pos": {
+                  "type": "argument",
+                  "argument": {
+                    "type": "minecraft:block_pos"
+                  },
+                  "children": {
+                    "biome": {
+                      "type": "argument",
+                      "argument": {
+                        "type": "minecraft:resource_or_tag",
+                        "registry": "minecraft:worldgen/biome"
+                      },
+                      "executable": true
+                    }
+                  }
+                }
+              }
+            },
             "block": {
               "type": "literal",
               "children": {
                 "pos": {
                   "type": "argument",
-                  "parser": "minecraft:block_pos",
+                  "argument": {
+                    "type": "minecraft:block_pos"
+                  },
                   "children": {
                     "block": {
                       "type": "argument",
-                      "parser": "minecraft:block_predicate",
+                      "argument": {
+                        "type": "minecraft:block_predicate"
+                      },
                       "executable": true
+                    }
+                  }
+                }
+              }
+            },
+            "blocks": {
+              "type": "literal",
+              "children": {
+                "start": {
+                  "type": "argument",
+                  "argument": {
+                    "type": "minecraft:block_pos"
+                  },
+                  "children": {
+                    "end": {
+                      "type": "argument",
+                      "argument": {
+                        "type": "minecraft:block_pos"
+                      },
+                      "children": {
+                        "destination": {
+                          "type": "argument",
+                          "argument": {
+                            "type": "minecraft:block_pos"
+                          },
+                          "children": {
+                            "all": {
+                              "type": "literal",
+                              "executable": true
+                            },
+                            "masked": {
+                              "type": "literal",
+                              "executable": true
+                            }
+                          }
+                        }
+                      }
                     }
                   }
                 }
@@ -198,18 +385,17 @@
               "children": {
                 "pattern": {
                   "type": "argument",
-                  "parser": "brigadier:string",
-                  "properties": {
-                    "type": "phrase"
+                  "argument": {
+                    "type": "minecraft:quoted_string"
                   },
                   "executable": true,
                   "children": {
-                    "receivers": {
+                    "players": {
                       "type": "argument",
-                      "parser": "minecraft:entity",
-                      "properties": {
-                        "type": "players",
-                        "amount": "multiple"
+                      "argument": {
+                        "type": "minecraft:entity",
+                        "players_only": true,
+                        "single_result": false
                       },
                       "executable": true
                     }
@@ -223,13 +409,17 @@
                 "block": {
                   "type": "literal",
                   "children": {
-                    "sourcePos": {
+                    "source": {
                       "type": "argument",
-                      "parser": "minecraft:block_pos",
+                      "argument": {
+                        "type": "minecraft:block_pos"
+                      },
                       "children": {
                         "path": {
                           "type": "argument",
-                          "parser": "minecraft:nbt_path",
+                          "argument": {
+                            "type": "minecraft:nbt_path"
+                          },
                           "executable": true
                         }
                       }
@@ -241,15 +431,17 @@
                   "children": {
                     "source": {
                       "type": "argument",
-                      "parser": "minecraft:entity",
-                      "properties": {
-                        "type": "entities",
-                        "amount": "single"
+                      "argument": {
+                        "type": "minecraft:entity",
+                        "players_only": false,
+                        "single_result": true
                       },
                       "children": {
                         "path": {
                           "type": "argument",
-                          "parser": "minecraft:nbt_path",
+                          "argument": {
+                            "type": "minecraft:nbt_path"
+                          },
                           "executable": true
                         }
                       }
@@ -261,16 +453,35 @@
                   "children": {
                     "source": {
                       "type": "argument",
-                      "parser": "minecraft:resource_location",
+                      "argument": {
+                        "type": "minecraft:resource_location"
+                      },
                       "children": {
                         "path": {
                           "type": "argument",
-                          "parser": "minecraft:nbt_path",
+                          "argument": {
+                            "type": "minecraft:nbt_path"
+                          },
                           "executable": true
                         }
+                      },
+                      "custom_suggestion": {
+                        "type": "minecraft:ask_server"
                       }
                     }
                   }
+                }
+              }
+            },
+            "dimension": {
+              "type": "literal",
+              "children": {
+                "dimension": {
+                  "type": "argument",
+                  "argument": {
+                    "type": "minecraft:dimension"
+                  },
+                  "executable": true
                 }
               }
             },
@@ -279,10 +490,10 @@
               "children": {
                 "entities": {
                   "type": "argument",
-                  "parser": "minecraft:entity",
-                  "properties": {
-                    "type": "entities",
-                    "amount": "multiple"
+                  "argument": {
+                    "type": "minecraft:entity",
+                    "players_only": false,
+                    "single_result": false
                   },
                   "executable": true,
                   "children": {
@@ -290,6 +501,21 @@
                       "type": "literal",
                       "executable": true
                     }
+                  }
+                }
+              }
+            },
+            "function": {
+              "type": "literal",
+              "children": {
+                "function": {
+                  "type": "argument",
+                  "argument": {
+                    "type": "minecraft:function"
+                  },
+                  "executable": true,
+                  "custom_suggestion": {
+                    "type": "minecraft:ask_server"
                   }
                 }
               }
@@ -302,15 +528,22 @@
                   "children": {
                     "pos": {
                       "type": "argument",
-                      "parser": "minecraft:block_pos",
+                      "argument": {
+                        "type": "minecraft:block_pos"
+                      },
                       "children": {
                         "slots": {
                           "type": "argument",
-                          "parser": "minecraft:item_slots",
+                          "argument": {
+                            "type": "minecraft:slot_source",
+                            "context": "minecraft:command_slot_source"
+                          },
                           "children": {
-                            "item_predicate": {
+                            "predicate": {
                               "type": "argument",
-                              "parser": "minecraft:item_predicate",
+                              "argument": {
+                                "type": "minecraft:item_predicate"
+                              },
                               "executable": true
                             }
                           }
@@ -324,19 +557,24 @@
                   "children": {
                     "entities": {
                       "type": "argument",
-                      "parser": "minecraft:entity",
-                      "properties": {
-                        "type": "entities",
-                        "amount": "multiple"
+                      "argument": {
+                        "type": "minecraft:entity",
+                        "players_only": false,
+                        "single_result": false
                       },
                       "children": {
                         "slots": {
                           "type": "argument",
-                          "parser": "minecraft:item_slots",
+                          "argument": {
+                            "type": "minecraft:slot_source",
+                            "context": "minecraft:command_slot_source"
+                          },
                           "children": {
-                            "item_predicate": {
+                            "predicate": {
                               "type": "argument",
-                              "parser": "minecraft:item_predicate",
+                              "argument": {
+                                "type": "minecraft:item_predicate"
+                              },
                               "executable": true
                             }
                           }
@@ -347,45 +585,86 @@
                 }
               }
             },
+            "loaded": {
+              "type": "literal",
+              "children": {
+                "pos": {
+                  "type": "argument",
+                  "argument": {
+                    "type": "minecraft:block_pos"
+                  },
+                  "executable": true
+                }
+              }
+            },
             "predicate": {
               "type": "literal",
               "children": {
                 "predicate": {
                   "type": "argument",
-                  "parser": "minecraft:loot_predicate",
+                  "argument": {
+                    "type": "minecraft:loot_predicate",
+                    "context": "minecraft:command_predicate"
+                  },
                   "executable": true
                 }
               }
+            },
+            "result": {
+              "type": "literal",
+              "children": {
+                "range": {
+                  "type": "argument",
+                  "argument": {
+                    "type": "minecraft:int_range"
+                  },
+                  "children": {
+                    "run": {
+                      "type": "literal"
+                    }
+                  }
+                }
+              }
+            },
+            "run": {
+              "type": "literal"
             },
             "score": {
               "type": "literal",
               "children": {
                 "target": {
                   "type": "argument",
-                  "parser": "minecraft:score_holder",
-                  "properties": {
-                    "amount": "single"
+                  "argument": {
+                    "type": "minecraft:score_holder",
+                    "multiple": false
                   },
                   "children": {
-                    "targetObjective": {
+                    "target_objective": {
                       "type": "argument",
-                      "parser": "minecraft:objective",
+                      "argument": {
+                        "type": "minecraft:objective"
+                      },
                       "children": {
                         "<": {
                           "type": "literal",
                           "children": {
                             "source": {
                               "type": "argument",
-                              "parser": "minecraft:score_holder",
-                              "properties": {
-                                "amount": "single"
+                              "argument": {
+                                "type": "minecraft:score_holder",
+                                "multiple": false
                               },
                               "children": {
-                                "sourceObjective": {
+                                "source_objective": {
                                   "type": "argument",
-                                  "parser": "minecraft:objective",
+                                  "argument": {
+                                    "type": "minecraft:objective"
+                                  },
                                   "executable": true
                                 }
+                              },
+                              "custom_suggestion": {
+                                "type": "minecraft:ask_server"
                               }
                             }
                           }
@@ -395,16 +674,21 @@
                           "children": {
                             "source": {
                               "type": "argument",
-                              "parser": "minecraft:score_holder",
-                              "properties": {
-                                "amount": "single"
+                              "argument": {
+                                "type": "minecraft:score_holder",
+                                "multiple": false
                               },
                               "children": {
-                                "sourceObjective": {
+                                "source_objective": {
                                   "type": "argument",
-                                  "parser": "minecraft:objective",
+                                  "argument": {
+                                    "type": "minecraft:objective"
+                                  },
                                   "executable": true
                                 }
+                              },
+                              "custom_suggestion": {
+                                "type": "minecraft:ask_server"
                               }
                             }
                           }
@@ -414,16 +698,21 @@
                           "children": {
                             "source": {
                               "type": "argument",
-                              "parser": "minecraft:score_holder",
-                              "properties": {
-                                "amount": "single"
+                              "argument": {
+                                "type": "minecraft:score_holder",
+                                "multiple": false
                               },
                               "children": {
-                                "sourceObjective": {
+                                "source_objective": {
                                   "type": "argument",
-                                  "parser": "minecraft:objective",
+                                  "argument": {
+                                    "type": "minecraft:objective"
+                                  },
                                   "executable": true
                                 }
+                              },
+                              "custom_suggestion": {
+                                "type": "minecraft:ask_server"
                               }
                             }
                           }
@@ -433,16 +722,45 @@
                           "children": {
                             "source": {
                               "type": "argument",
-                              "parser": "minecraft:score_holder",
-                              "properties": {
-                                "amount": "single"
+                              "argument": {
+                                "type": "minecraft:score_holder",
+                                "multiple": false
                               },
                               "children": {
-                                "sourceObjective": {
+                                "source_objective": {
                                   "type": "argument",
-                                  "parser": "minecraft:objective",
+                                  "argument": {
+                                    "type": "minecraft:objective"
+                                  },
                                   "executable": true
                                 }
+                              },
+                              "custom_suggestion": {
+                                "type": "minecraft:ask_server"
+                              }
+                            }
+                          }
+                        },
+                        ">=": {
+                          "type": "literal",
+                          "children": {
+                            "source": {
+                              "type": "argument",
+                              "argument": {
+                                "type": "minecraft:score_holder",
+                                "multiple": false
+                              },
+                              "children": {
+                                "source_objective": {
+                                  "type": "argument",
+                                  "argument": {
+                                    "type": "minecraft:objective"
+                                  },
+                                  "executable": true
+                                }
+                              },
+                              "custom_suggestion": {
+                                "type": "minecraft:ask_server"
                               }
                             }
                           }
@@ -452,13 +770,90 @@
                           "children": {
                             "range": {
                               "type": "argument",
-                              "parser": "minecraft:int_range",
+                              "argument": {
+                                "type": "minecraft:int_range"
+                              },
                               "executable": true
                             }
                           }
                         }
                       }
                     }
+                  },
+                  "custom_suggestion": {
+                    "type": "minecraft:ask_server"
+                  }
+                }
+              }
+            },
+            "slots": {
+              "type": "literal",
+              "children": {
+                "block": {
+                  "type": "literal",
+                  "children": {
+                    "pos": {
+                      "type": "argument",
+                      "argument": {
+                        "type": "minecraft:block_pos"
+                      },
+                      "children": {
+                        "slots": {
+                          "type": "argument",
+                          "argument": {
+                            "type": "minecraft:slot_source",
+                            "context": "minecraft:command_slot_source"
+                          },
+                          "executable": true
+                        }
+                      }
+                    }
+                  }
+                },
+                "entity": {
+                  "type": "literal",
+                  "children": {
+                    "entities": {
+                      "type": "argument",
+                      "argument": {
+                        "type": "minecraft:entity",
+                        "players_only": false,
+                        "single_result": false
+                      },
+                      "children": {
+                        "slots": {
+                          "type": "argument",
+                          "argument": {
+                            "type": "minecraft:slot_source",
+                            "context": "minecraft:command_slot_source"
+                          },
+                          "executable": true
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "stopwatch": {
+              "type": "literal",
+              "children": {
+                "id": {
+                  "type": "argument",
+                  "argument": {
+                    "type": "minecraft:resource_location"
+                  },
+                  "children": {
+                    "range": {
+                      "type": "argument",
+                      "argument": {
+                        "type": "minecraft:float_range"
+                      },
+                      "executable": true
+                    }
+                  },
+                  "custom_suggestion": {
+                    "type": "minecraft:ask_server"
                   }
                 }
               }
@@ -470,40 +865,69 @@
           "children": {
             "predicate": {
               "type": "argument",
-              "parser": "minecraft:loot_predicate",
+              "argument": {
+                "type": "minecraft:loot_predicate",
+                "context": "minecraft:command_predicate"
+              },
               "executable": true
             }
           }
+        },
+        "result": {
+          "type": "literal",
+          "children": {
+            "range": {
+              "type": "argument",
+              "argument": {
+                "type": "minecraft:int_range"
+              },
+              "children": {
+                "run": {
+                  "type": "literal"
+                }
+              }
+            }
+          }
+        },
+        "run": {
+          "type": "literal"
         },
         "score": {
           "type": "literal",
           "children": {
             "target": {
               "type": "argument",
-              "parser": "minecraft:score_holder",
-              "properties": {
-                "amount": "single"
+              "argument": {
+                "type": "minecraft:score_holder",
+                "multiple": false
               },
               "children": {
-                "targetObjective": {
+                "target_objective": {
                   "type": "argument",
-                  "parser": "minecraft:objective",
+                  "argument": {
+                    "type": "minecraft:objective"
+                  },
                   "children": {
                     "<": {
                       "type": "literal",
                       "children": {
                         "source": {
                           "type": "argument",
-                          "parser": "minecraft:score_holder",
-                          "properties": {
-                            "amount": "single"
+                          "argument": {
+                            "type": "minecraft:score_holder",
+                            "multiple": false
                           },
                           "children": {
-                            "sourceObjective": {
+                            "source_objective": {
                               "type": "argument",
-                              "parser": "minecraft:objective",
+                              "argument": {
+                                "type": "minecraft:objective"
+                              },
                               "executable": true
                             }
+                          },
+                          "custom_suggestion": {
+                            "type": "minecraft:ask_server"
                           }
                         }
                       }
@@ -513,16 +937,21 @@
                       "children": {
                         "source": {
                           "type": "argument",
-                          "parser": "minecraft:score_holder",
-                          "properties": {
-                            "amount": "single"
+                          "argument": {
+                            "type": "minecraft:score_holder",
+                            "multiple": false
                           },
                           "children": {
-                            "sourceObjective": {
+                            "source_objective": {
                               "type": "argument",
-                              "parser": "minecraft:objective",
+                              "argument": {
+                                "type": "minecraft:objective"
+                              },
                               "executable": true
                             }
+                          },
+                          "custom_suggestion": {
+                            "type": "minecraft:ask_server"
                           }
                         }
                       }
@@ -532,16 +961,21 @@
                       "children": {
                         "source": {
                           "type": "argument",
-                          "parser": "minecraft:score_holder",
-                          "properties": {
-                            "amount": "single"
+                          "argument": {
+                            "type": "minecraft:score_holder",
+                            "multiple": false
                           },
                           "children": {
-                            "sourceObjective": {
+                            "source_objective": {
                               "type": "argument",
-                              "parser": "minecraft:objective",
+                              "argument": {
+                                "type": "minecraft:objective"
+                              },
                               "executable": true
                             }
+                          },
+                          "custom_suggestion": {
+                            "type": "minecraft:ask_server"
                           }
                         }
                       }
@@ -551,16 +985,45 @@
                       "children": {
                         "source": {
                           "type": "argument",
-                          "parser": "minecraft:score_holder",
-                          "properties": {
-                            "amount": "single"
+                          "argument": {
+                            "type": "minecraft:score_holder",
+                            "multiple": false
                           },
                           "children": {
-                            "sourceObjective": {
+                            "source_objective": {
                               "type": "argument",
-                              "parser": "minecraft:objective",
+                              "argument": {
+                                "type": "minecraft:objective"
+                              },
                               "executable": true
                             }
+                          },
+                          "custom_suggestion": {
+                            "type": "minecraft:ask_server"
+                          }
+                        }
+                      }
+                    },
+                    ">=": {
+                      "type": "literal",
+                      "children": {
+                        "source": {
+                          "type": "argument",
+                          "argument": {
+                            "type": "minecraft:score_holder",
+                            "multiple": false
+                          },
+                          "children": {
+                            "source_objective": {
+                              "type": "argument",
+                              "argument": {
+                                "type": "minecraft:objective"
+                              },
+                              "executable": true
+                            }
+                          },
+                          "custom_suggestion": {
+                            "type": "minecraft:ask_server"
                           }
                         }
                       }
@@ -570,33 +1033,179 @@
                       "children": {
                         "range": {
                           "type": "argument",
-                          "parser": "minecraft:int_range",
+                          "argument": {
+                            "type": "minecraft:int_range"
+                          },
                           "executable": true
                         }
                       }
                     }
                   }
                 }
+              },
+              "custom_suggestion": {
+                "type": "minecraft:ask_server"
               }
             }
           }
+        },
+        "slots": {
+          "type": "literal",
+          "children": {
+            "block": {
+              "type": "literal",
+              "children": {
+                "pos": {
+                  "type": "argument",
+                  "argument": {
+                    "type": "minecraft:block_pos"
+                  },
+                  "children": {
+                    "slots": {
+                      "type": "argument",
+                      "argument": {
+                        "type": "minecraft:slot_source",
+                        "context": "minecraft:command_slot_source"
+                      },
+                      "executable": true
+                    }
+                  }
+                }
+              }
+            },
+            "entity": {
+              "type": "literal",
+              "children": {
+                "entities": {
+                  "type": "argument",
+                  "argument": {
+                    "type": "minecraft:entity",
+                    "players_only": false,
+                    "single_result": false
+                  },
+                  "children": {
+                    "slots": {
+                      "type": "argument",
+                      "argument": {
+                        "type": "minecraft:slot_source",
+                        "context": "minecraft:command_slot_source"
+                      },
+                      "executable": true
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "stopwatch": {
+          "type": "literal",
+          "children": {
+            "id": {
+              "type": "argument",
+              "argument": {
+                "type": "minecraft:resource_location"
+              },
+              "children": {
+                "range": {
+                  "type": "argument",
+                  "argument": {
+                    "type": "minecraft:float_range"
+                  },
+                  "executable": true
+                }
+              },
+              "custom_suggestion": {
+                "type": "minecraft:ask_server"
+              }
+            }
+          }
+        }
+      },
+      "permissions": {
+        "type": "minecraft:require",
+        "permission": {
+          "type": "minecraft:command_level",
+          "level": "gamemasters"
         }
       }
     },
     "await": {
       "type": "literal",
       "children": {
+        "biome": {
+          "type": "literal",
+          "children": {
+            "pos": {
+              "type": "argument",
+              "argument": {
+                "type": "minecraft:block_pos"
+              },
+              "children": {
+                "biome": {
+                  "type": "argument",
+                  "argument": {
+                    "type": "minecraft:resource_or_tag",
+                    "registry": "minecraft:worldgen/biome"
+                  },
+                  "executable": true
+                }
+              }
+            }
+          }
+        },
         "block": {
           "type": "literal",
           "children": {
             "pos": {
               "type": "argument",
-              "parser": "minecraft:block_pos",
+              "argument": {
+                "type": "minecraft:block_pos"
+              },
               "children": {
                 "block": {
                   "type": "argument",
-                  "parser": "minecraft:block_predicate",
+                  "argument": {
+                    "type": "minecraft:block_predicate"
+                  },
                   "executable": true
+                }
+              }
+            }
+          }
+        },
+        "blocks": {
+          "type": "literal",
+          "children": {
+            "start": {
+              "type": "argument",
+              "argument": {
+                "type": "minecraft:block_pos"
+              },
+              "children": {
+                "end": {
+                  "type": "argument",
+                  "argument": {
+                    "type": "minecraft:block_pos"
+                  },
+                  "children": {
+                    "destination": {
+                      "type": "argument",
+                      "argument": {
+                        "type": "minecraft:block_pos"
+                      },
+                      "children": {
+                        "all": {
+                          "type": "literal",
+                          "executable": true
+                        },
+                        "masked": {
+                          "type": "literal",
+                          "executable": true
+                        }
+                      }
+                    }
+                  }
                 }
               }
             }
@@ -607,18 +1216,17 @@
           "children": {
             "pattern": {
               "type": "argument",
-              "parser": "brigadier:string",
-              "properties": {
-                "type": "phrase"
+              "argument": {
+                "type": "minecraft:quoted_string"
               },
               "executable": true,
               "children": {
-                "receivers": {
+                "players": {
                   "type": "argument",
-                  "parser": "minecraft:entity",
-                  "properties": {
-                    "type": "players",
-                    "amount": "multiple"
+                  "argument": {
+                    "type": "minecraft:entity",
+                    "players_only": true,
+                    "single_result": false
                   },
                   "executable": true
                 }
@@ -632,13 +1240,17 @@
             "block": {
               "type": "literal",
               "children": {
-                "sourcePos": {
+                "source": {
                   "type": "argument",
-                  "parser": "minecraft:block_pos",
+                  "argument": {
+                    "type": "minecraft:block_pos"
+                  },
                   "children": {
                     "path": {
                       "type": "argument",
-                      "parser": "minecraft:nbt_path",
+                      "argument": {
+                        "type": "minecraft:nbt_path"
+                      },
                       "executable": true
                     }
                   }
@@ -650,15 +1262,17 @@
               "children": {
                 "source": {
                   "type": "argument",
-                  "parser": "minecraft:entity",
-                  "properties": {
-                    "type": "entities",
-                    "amount": "single"
+                  "argument": {
+                    "type": "minecraft:entity",
+                    "players_only": false,
+                    "single_result": true
                   },
                   "children": {
                     "path": {
                       "type": "argument",
-                      "parser": "minecraft:nbt_path",
+                      "argument": {
+                        "type": "minecraft:nbt_path"
+                      },
                       "executable": true
                     }
                   }
@@ -670,13 +1284,20 @@
               "children": {
                 "source": {
                   "type": "argument",
-                  "parser": "minecraft:resource_location",
+                  "argument": {
+                    "type": "minecraft:resource_location"
+                  },
                   "children": {
                     "path": {
                       "type": "argument",
-                      "parser": "minecraft:nbt_path",
+                      "argument": {
+                        "type": "minecraft:nbt_path"
+                      },
                       "executable": true
                     }
+                  },
+                  "custom_suggestion": {
+                    "type": "minecraft:ask_server"
                   }
                 }
               }
@@ -688,9 +1309,21 @@
           "children": {
             "time": {
               "type": "argument",
-              "parser": "minecraft:time",
-              "properties": {
-                "min": 0
+              "argument": {
+                "type": "minecraft:time",
+                "min": 1
+              },
+              "executable": true
+            }
+          }
+        },
+        "dimension": {
+          "type": "literal",
+          "children": {
+            "dimension": {
+              "type": "argument",
+              "argument": {
+                "type": "minecraft:dimension"
               },
               "executable": true
             }
@@ -701,10 +1334,10 @@
           "children": {
             "entities": {
               "type": "argument",
-              "parser": "minecraft:entity",
-              "properties": {
-                "type": "entities",
-                "amount": "multiple"
+              "argument": {
+                "type": "minecraft:entity",
+                "players_only": false,
+                "single_result": false
               },
               "executable": true,
               "children": {
@@ -712,6 +1345,21 @@
                   "type": "literal",
                   "executable": true
                 }
+              }
+            }
+          }
+        },
+        "function": {
+          "type": "literal",
+          "children": {
+            "function": {
+              "type": "argument",
+              "argument": {
+                "type": "minecraft:function"
+              },
+              "executable": true,
+              "custom_suggestion": {
+                "type": "minecraft:ask_server"
               }
             }
           }
@@ -724,15 +1372,22 @@
               "children": {
                 "pos": {
                   "type": "argument",
-                  "parser": "minecraft:block_pos",
+                  "argument": {
+                    "type": "minecraft:block_pos"
+                  },
                   "children": {
                     "slots": {
                       "type": "argument",
-                      "parser": "minecraft:item_slots",
+                      "argument": {
+                        "type": "minecraft:slot_source",
+                        "context": "minecraft:command_slot_source"
+                      },
                       "children": {
-                        "item_predicate": {
+                        "predicate": {
                           "type": "argument",
-                          "parser": "minecraft:item_predicate",
+                          "argument": {
+                            "type": "minecraft:item_predicate"
+                          },
                           "executable": true
                         }
                       }
@@ -746,19 +1401,24 @@
               "children": {
                 "entities": {
                   "type": "argument",
-                  "parser": "minecraft:entity",
-                  "properties": {
-                    "type": "entities",
-                    "amount": "multiple"
+                  "argument": {
+                    "type": "minecraft:entity",
+                    "players_only": false,
+                    "single_result": false
                   },
                   "children": {
                     "slots": {
                       "type": "argument",
-                      "parser": "minecraft:item_slots",
+                      "argument": {
+                        "type": "minecraft:slot_source",
+                        "context": "minecraft:command_slot_source"
+                      },
                       "children": {
-                        "item_predicate": {
+                        "predicate": {
                           "type": "argument",
-                          "parser": "minecraft:item_predicate",
+                          "argument": {
+                            "type": "minecraft:item_predicate"
+                          },
                           "executable": true
                         }
                       }
@@ -769,20 +1429,94 @@
             }
           }
         },
+        "loaded": {
+          "type": "literal",
+          "children": {
+            "pos": {
+              "type": "argument",
+              "argument": {
+                "type": "minecraft:block_pos"
+              },
+              "executable": true
+            }
+          }
+        },
         "not": {
           "type": "literal",
           "children": {
+            "biome": {
+              "type": "literal",
+              "children": {
+                "pos": {
+                  "type": "argument",
+                  "argument": {
+                    "type": "minecraft:block_pos"
+                  },
+                  "children": {
+                    "biome": {
+                      "type": "argument",
+                      "argument": {
+                        "type": "minecraft:resource_or_tag",
+                        "registry": "minecraft:worldgen/biome"
+                      },
+                      "executable": true
+                    }
+                  }
+                }
+              }
+            },
             "block": {
               "type": "literal",
               "children": {
                 "pos": {
                   "type": "argument",
-                  "parser": "minecraft:block_pos",
+                  "argument": {
+                    "type": "minecraft:block_pos"
+                  },
                   "children": {
                     "block": {
                       "type": "argument",
-                      "parser": "minecraft:block_predicate",
+                      "argument": {
+                        "type": "minecraft:block_predicate"
+                      },
                       "executable": true
+                    }
+                  }
+                }
+              }
+            },
+            "blocks": {
+              "type": "literal",
+              "children": {
+                "start": {
+                  "type": "argument",
+                  "argument": {
+                    "type": "minecraft:block_pos"
+                  },
+                  "children": {
+                    "end": {
+                      "type": "argument",
+                      "argument": {
+                        "type": "minecraft:block_pos"
+                      },
+                      "children": {
+                        "destination": {
+                          "type": "argument",
+                          "argument": {
+                            "type": "minecraft:block_pos"
+                          },
+                          "children": {
+                            "all": {
+                              "type": "literal",
+                              "executable": true
+                            },
+                            "masked": {
+                              "type": "literal",
+                              "executable": true
+                            }
+                          }
+                        }
+                      }
                     }
                   }
                 }
@@ -793,18 +1527,17 @@
               "children": {
                 "pattern": {
                   "type": "argument",
-                  "parser": "brigadier:string",
-                  "properties": {
-                    "type": "phrase"
+                  "argument": {
+                    "type": "minecraft:quoted_string"
                   },
                   "executable": true,
                   "children": {
-                    "receivers": {
+                    "players": {
                       "type": "argument",
-                      "parser": "minecraft:entity",
-                      "properties": {
-                        "type": "players",
-                        "amount": "multiple"
+                      "argument": {
+                        "type": "minecraft:entity",
+                        "players_only": true,
+                        "single_result": false
                       },
                       "executable": true
                     }
@@ -818,13 +1551,17 @@
                 "block": {
                   "type": "literal",
                   "children": {
-                    "sourcePos": {
+                    "source": {
                       "type": "argument",
-                      "parser": "minecraft:block_pos",
+                      "argument": {
+                        "type": "minecraft:block_pos"
+                      },
                       "children": {
                         "path": {
                           "type": "argument",
-                          "parser": "minecraft:nbt_path",
+                          "argument": {
+                            "type": "minecraft:nbt_path"
+                          },
                           "executable": true
                         }
                       }
@@ -836,15 +1573,17 @@
                   "children": {
                     "source": {
                       "type": "argument",
-                      "parser": "minecraft:entity",
-                      "properties": {
-                        "type": "entities",
-                        "amount": "single"
+                      "argument": {
+                        "type": "minecraft:entity",
+                        "players_only": false,
+                        "single_result": true
                       },
                       "children": {
                         "path": {
                           "type": "argument",
-                          "parser": "minecraft:nbt_path",
+                          "argument": {
+                            "type": "minecraft:nbt_path"
+                          },
                           "executable": true
                         }
                       }
@@ -856,27 +1595,33 @@
                   "children": {
                     "source": {
                       "type": "argument",
-                      "parser": "minecraft:resource_location",
+                      "argument": {
+                        "type": "minecraft:resource_location"
+                      },
                       "children": {
                         "path": {
                           "type": "argument",
-                          "parser": "minecraft:nbt_path",
+                          "argument": {
+                            "type": "minecraft:nbt_path"
+                          },
                           "executable": true
                         }
+                      },
+                      "custom_suggestion": {
+                        "type": "minecraft:ask_server"
                       }
                     }
                   }
                 }
               }
             },
-            "delay": {
+            "dimension": {
               "type": "literal",
               "children": {
-                "time": {
+                "dimension": {
                   "type": "argument",
-                  "parser": "minecraft:time",
-                  "properties": {
-                    "min": 0
+                  "argument": {
+                    "type": "minecraft:dimension"
                   },
                   "executable": true
                 }
@@ -887,10 +1632,10 @@
               "children": {
                 "entities": {
                   "type": "argument",
-                  "parser": "minecraft:entity",
-                  "properties": {
-                    "type": "entities",
-                    "amount": "multiple"
+                  "argument": {
+                    "type": "minecraft:entity",
+                    "players_only": false,
+                    "single_result": false
                   },
                   "executable": true,
                   "children": {
@@ -898,6 +1643,21 @@
                       "type": "literal",
                       "executable": true
                     }
+                  }
+                }
+              }
+            },
+            "function": {
+              "type": "literal",
+              "children": {
+                "function": {
+                  "type": "argument",
+                  "argument": {
+                    "type": "minecraft:function"
+                  },
+                  "executable": true,
+                  "custom_suggestion": {
+                    "type": "minecraft:ask_server"
                   }
                 }
               }
@@ -910,15 +1670,22 @@
                   "children": {
                     "pos": {
                       "type": "argument",
-                      "parser": "minecraft:block_pos",
+                      "argument": {
+                        "type": "minecraft:block_pos"
+                      },
                       "children": {
                         "slots": {
                           "type": "argument",
-                          "parser": "minecraft:item_slots",
+                          "argument": {
+                            "type": "minecraft:slot_source",
+                            "context": "minecraft:command_slot_source"
+                          },
                           "children": {
-                            "item_predicate": {
+                            "predicate": {
                               "type": "argument",
-                              "parser": "minecraft:item_predicate",
+                              "argument": {
+                                "type": "minecraft:item_predicate"
+                              },
                               "executable": true
                             }
                           }
@@ -932,19 +1699,24 @@
                   "children": {
                     "entities": {
                       "type": "argument",
-                      "parser": "minecraft:entity",
-                      "properties": {
-                        "type": "entities",
-                        "amount": "multiple"
+                      "argument": {
+                        "type": "minecraft:entity",
+                        "players_only": false,
+                        "single_result": false
                       },
                       "children": {
                         "slots": {
                           "type": "argument",
-                          "parser": "minecraft:item_slots",
+                          "argument": {
+                            "type": "minecraft:slot_source",
+                            "context": "minecraft:command_slot_source"
+                          },
                           "children": {
-                            "item_predicate": {
+                            "predicate": {
                               "type": "argument",
-                              "parser": "minecraft:item_predicate",
+                              "argument": {
+                                "type": "minecraft:item_predicate"
+                              },
                               "executable": true
                             }
                           }
@@ -955,45 +1727,86 @@
                 }
               }
             },
+            "loaded": {
+              "type": "literal",
+              "children": {
+                "pos": {
+                  "type": "argument",
+                  "argument": {
+                    "type": "minecraft:block_pos"
+                  },
+                  "executable": true
+                }
+              }
+            },
             "predicate": {
               "type": "literal",
               "children": {
                 "predicate": {
                   "type": "argument",
-                  "parser": "minecraft:loot_predicate",
+                  "argument": {
+                    "type": "minecraft:loot_predicate",
+                    "context": "minecraft:command_predicate"
+                  },
                   "executable": true
                 }
               }
+            },
+            "result": {
+              "type": "literal",
+              "children": {
+                "range": {
+                  "type": "argument",
+                  "argument": {
+                    "type": "minecraft:int_range"
+                  },
+                  "children": {
+                    "run": {
+                      "type": "literal"
+                    }
+                  }
+                }
+              }
+            },
+            "run": {
+              "type": "literal"
             },
             "score": {
               "type": "literal",
               "children": {
                 "target": {
                   "type": "argument",
-                  "parser": "minecraft:score_holder",
-                  "properties": {
-                    "amount": "single"
+                  "argument": {
+                    "type": "minecraft:score_holder",
+                    "multiple": false
                   },
                   "children": {
-                    "targetObjective": {
+                    "target_objective": {
                       "type": "argument",
-                      "parser": "minecraft:objective",
+                      "argument": {
+                        "type": "minecraft:objective"
+                      },
                       "children": {
                         "<": {
                           "type": "literal",
                           "children": {
                             "source": {
                               "type": "argument",
-                              "parser": "minecraft:score_holder",
-                              "properties": {
-                                "amount": "single"
+                              "argument": {
+                                "type": "minecraft:score_holder",
+                                "multiple": false
                               },
                               "children": {
-                                "sourceObjective": {
+                                "source_objective": {
                                   "type": "argument",
-                                  "parser": "minecraft:objective",
+                                  "argument": {
+                                    "type": "minecraft:objective"
+                                  },
                                   "executable": true
                                 }
+                              },
+                              "custom_suggestion": {
+                                "type": "minecraft:ask_server"
                               }
                             }
                           }
@@ -1003,16 +1816,21 @@
                           "children": {
                             "source": {
                               "type": "argument",
-                              "parser": "minecraft:score_holder",
-                              "properties": {
-                                "amount": "single"
+                              "argument": {
+                                "type": "minecraft:score_holder",
+                                "multiple": false
                               },
                               "children": {
-                                "sourceObjective": {
+                                "source_objective": {
                                   "type": "argument",
-                                  "parser": "minecraft:objective",
+                                  "argument": {
+                                    "type": "minecraft:objective"
+                                  },
                                   "executable": true
                                 }
+                              },
+                              "custom_suggestion": {
+                                "type": "minecraft:ask_server"
                               }
                             }
                           }
@@ -1022,16 +1840,21 @@
                           "children": {
                             "source": {
                               "type": "argument",
-                              "parser": "minecraft:score_holder",
-                              "properties": {
-                                "amount": "single"
+                              "argument": {
+                                "type": "minecraft:score_holder",
+                                "multiple": false
                               },
                               "children": {
-                                "sourceObjective": {
+                                "source_objective": {
                                   "type": "argument",
-                                  "parser": "minecraft:objective",
+                                  "argument": {
+                                    "type": "minecraft:objective"
+                                  },
                                   "executable": true
                                 }
+                              },
+                              "custom_suggestion": {
+                                "type": "minecraft:ask_server"
                               }
                             }
                           }
@@ -1041,16 +1864,45 @@
                           "children": {
                             "source": {
                               "type": "argument",
-                              "parser": "minecraft:score_holder",
-                              "properties": {
-                                "amount": "single"
+                              "argument": {
+                                "type": "minecraft:score_holder",
+                                "multiple": false
                               },
                               "children": {
-                                "sourceObjective": {
+                                "source_objective": {
                                   "type": "argument",
-                                  "parser": "minecraft:objective",
+                                  "argument": {
+                                    "type": "minecraft:objective"
+                                  },
                                   "executable": true
                                 }
+                              },
+                              "custom_suggestion": {
+                                "type": "minecraft:ask_server"
+                              }
+                            }
+                          }
+                        },
+                        ">=": {
+                          "type": "literal",
+                          "children": {
+                            "source": {
+                              "type": "argument",
+                              "argument": {
+                                "type": "minecraft:score_holder",
+                                "multiple": false
+                              },
+                              "children": {
+                                "source_objective": {
+                                  "type": "argument",
+                                  "argument": {
+                                    "type": "minecraft:objective"
+                                  },
+                                  "executable": true
+                                }
+                              },
+                              "custom_suggestion": {
+                                "type": "minecraft:ask_server"
                               }
                             }
                           }
@@ -1060,13 +1912,90 @@
                           "children": {
                             "range": {
                               "type": "argument",
-                              "parser": "minecraft:int_range",
+                              "argument": {
+                                "type": "minecraft:int_range"
+                              },
                               "executable": true
                             }
                           }
                         }
                       }
                     }
+                  },
+                  "custom_suggestion": {
+                    "type": "minecraft:ask_server"
+                  }
+                }
+              }
+            },
+            "slots": {
+              "type": "literal",
+              "children": {
+                "block": {
+                  "type": "literal",
+                  "children": {
+                    "pos": {
+                      "type": "argument",
+                      "argument": {
+                        "type": "minecraft:block_pos"
+                      },
+                      "children": {
+                        "slots": {
+                          "type": "argument",
+                          "argument": {
+                            "type": "minecraft:slot_source",
+                            "context": "minecraft:command_slot_source"
+                          },
+                          "executable": true
+                        }
+                      }
+                    }
+                  }
+                },
+                "entity": {
+                  "type": "literal",
+                  "children": {
+                    "entities": {
+                      "type": "argument",
+                      "argument": {
+                        "type": "minecraft:entity",
+                        "players_only": false,
+                        "single_result": false
+                      },
+                      "children": {
+                        "slots": {
+                          "type": "argument",
+                          "argument": {
+                            "type": "minecraft:slot_source",
+                            "context": "minecraft:command_slot_source"
+                          },
+                          "executable": true
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "stopwatch": {
+              "type": "literal",
+              "children": {
+                "id": {
+                  "type": "argument",
+                  "argument": {
+                    "type": "minecraft:resource_location"
+                  },
+                  "children": {
+                    "range": {
+                      "type": "argument",
+                      "argument": {
+                        "type": "minecraft:float_range"
+                      },
+                      "executable": true
+                    }
+                  },
+                  "custom_suggestion": {
+                    "type": "minecraft:ask_server"
                   }
                 }
               }
@@ -1078,40 +2007,69 @@
           "children": {
             "predicate": {
               "type": "argument",
-              "parser": "minecraft:loot_predicate",
+              "argument": {
+                "type": "minecraft:loot_predicate",
+                "context": "minecraft:command_predicate"
+              },
               "executable": true
             }
           }
+        },
+        "result": {
+          "type": "literal",
+          "children": {
+            "range": {
+              "type": "argument",
+              "argument": {
+                "type": "minecraft:int_range"
+              },
+              "children": {
+                "run": {
+                  "type": "literal"
+                }
+              }
+            }
+          }
+        },
+        "run": {
+          "type": "literal"
         },
         "score": {
           "type": "literal",
           "children": {
             "target": {
               "type": "argument",
-              "parser": "minecraft:score_holder",
-              "properties": {
-                "amount": "single"
+              "argument": {
+                "type": "minecraft:score_holder",
+                "multiple": false
               },
               "children": {
-                "targetObjective": {
+                "target_objective": {
                   "type": "argument",
-                  "parser": "minecraft:objective",
+                  "argument": {
+                    "type": "minecraft:objective"
+                  },
                   "children": {
                     "<": {
                       "type": "literal",
                       "children": {
                         "source": {
                           "type": "argument",
-                          "parser": "minecraft:score_holder",
-                          "properties": {
-                            "amount": "single"
+                          "argument": {
+                            "type": "minecraft:score_holder",
+                            "multiple": false
                           },
                           "children": {
-                            "sourceObjective": {
+                            "source_objective": {
                               "type": "argument",
-                              "parser": "minecraft:objective",
+                              "argument": {
+                                "type": "minecraft:objective"
+                              },
                               "executable": true
                             }
+                          },
+                          "custom_suggestion": {
+                            "type": "minecraft:ask_server"
                           }
                         }
                       }
@@ -1121,16 +2079,21 @@
                       "children": {
                         "source": {
                           "type": "argument",
-                          "parser": "minecraft:score_holder",
-                          "properties": {
-                            "amount": "single"
+                          "argument": {
+                            "type": "minecraft:score_holder",
+                            "multiple": false
                           },
                           "children": {
-                            "sourceObjective": {
+                            "source_objective": {
                               "type": "argument",
-                              "parser": "minecraft:objective",
+                              "argument": {
+                                "type": "minecraft:objective"
+                              },
                               "executable": true
                             }
+                          },
+                          "custom_suggestion": {
+                            "type": "minecraft:ask_server"
                           }
                         }
                       }
@@ -1140,16 +2103,21 @@
                       "children": {
                         "source": {
                           "type": "argument",
-                          "parser": "minecraft:score_holder",
-                          "properties": {
-                            "amount": "single"
+                          "argument": {
+                            "type": "minecraft:score_holder",
+                            "multiple": false
                           },
                           "children": {
-                            "sourceObjective": {
+                            "source_objective": {
                               "type": "argument",
-                              "parser": "minecraft:objective",
+                              "argument": {
+                                "type": "minecraft:objective"
+                              },
                               "executable": true
                             }
+                          },
+                          "custom_suggestion": {
+                            "type": "minecraft:ask_server"
                           }
                         }
                       }
@@ -1159,16 +2127,45 @@
                       "children": {
                         "source": {
                           "type": "argument",
-                          "parser": "minecraft:score_holder",
-                          "properties": {
-                            "amount": "single"
+                          "argument": {
+                            "type": "minecraft:score_holder",
+                            "multiple": false
                           },
                           "children": {
-                            "sourceObjective": {
+                            "source_objective": {
                               "type": "argument",
-                              "parser": "minecraft:objective",
+                              "argument": {
+                                "type": "minecraft:objective"
+                              },
                               "executable": true
                             }
+                          },
+                          "custom_suggestion": {
+                            "type": "minecraft:ask_server"
+                          }
+                        }
+                      }
+                    },
+                    ">=": {
+                      "type": "literal",
+                      "children": {
+                        "source": {
+                          "type": "argument",
+                          "argument": {
+                            "type": "minecraft:score_holder",
+                            "multiple": false
+                          },
+                          "children": {
+                            "source_objective": {
+                              "type": "argument",
+                              "argument": {
+                                "type": "minecraft:objective"
+                              },
+                              "executable": true
+                            }
+                          },
+                          "custom_suggestion": {
+                            "type": "minecraft:ask_server"
                           }
                         }
                       }
@@ -1178,16 +2175,100 @@
                       "children": {
                         "range": {
                           "type": "argument",
-                          "parser": "minecraft:int_range",
+                          "argument": {
+                            "type": "minecraft:int_range"
+                          },
                           "executable": true
                         }
                       }
                     }
                   }
                 }
+              },
+              "custom_suggestion": {
+                "type": "minecraft:ask_server"
               }
             }
           }
+        },
+        "slots": {
+          "type": "literal",
+          "children": {
+            "block": {
+              "type": "literal",
+              "children": {
+                "pos": {
+                  "type": "argument",
+                  "argument": {
+                    "type": "minecraft:block_pos"
+                  },
+                  "children": {
+                    "slots": {
+                      "type": "argument",
+                      "argument": {
+                        "type": "minecraft:slot_source",
+                        "context": "minecraft:command_slot_source"
+                      },
+                      "executable": true
+                    }
+                  }
+                }
+              }
+            },
+            "entity": {
+              "type": "literal",
+              "children": {
+                "entities": {
+                  "type": "argument",
+                  "argument": {
+                    "type": "minecraft:entity",
+                    "players_only": false,
+                    "single_result": false
+                  },
+                  "children": {
+                    "slots": {
+                      "type": "argument",
+                      "argument": {
+                        "type": "minecraft:slot_source",
+                        "context": "minecraft:command_slot_source"
+                      },
+                      "executable": true
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "stopwatch": {
+          "type": "literal",
+          "children": {
+            "id": {
+              "type": "argument",
+              "argument": {
+                "type": "minecraft:resource_location"
+              },
+              "children": {
+                "range": {
+                  "type": "argument",
+                  "argument": {
+                    "type": "minecraft:float_range"
+                  },
+                  "executable": true
+                }
+              },
+              "custom_suggestion": {
+                "type": "minecraft:ask_server"
+              }
+            }
+          }
+        }
+      },
+      "permissions": {
+        "type": "minecraft:require",
+        "permission": {
+          "type": "minecraft:command_level",
+          "level": "gamemasters"
         }
       }
     },
@@ -1196,10 +2277,10 @@
       "children": {
         "dummy": {
           "type": "argument",
-          "parser": "minecraft:entity",
-          "properties": {
-            "type": "entities",
-            "amount": "single"
+          "argument": {
+            "type": "minecraft:entity",
+            "players_only": false,
+            "single_result": true
           },
           "children": {
             "attack": {
@@ -1207,10 +2288,10 @@
               "children": {
                 "entity": {
                   "type": "argument",
-                  "parser": "minecraft:entity",
-                  "properties": {
-                    "type": "entities",
-                    "amount": "single"
+                  "argument": {
+                    "type": "minecraft:entity",
+                    "players_only": false,
+                    "single_result": true
                   },
                   "executable": true
                 }
@@ -1223,6 +2304,24 @@
                 "all": {
                   "type": "literal",
                   "executable": true
+                },
+                "from": {
+                  "type": "literal",
+                  "children": {
+                    "slot": {
+                      "type": "argument",
+                      "argument": {
+                        "type": "minecraft:item_slot"
+                      },
+                      "executable": true,
+                      "children": {
+                        "all": {
+                          "type": "literal",
+                          "executable": true
+                        }
+                      }
+                    }
+                  }
                 }
               }
             },
@@ -1234,12 +2333,28 @@
               "type": "literal",
               "executable": true
             },
+            "mainhand": {
+              "type": "literal",
+              "children": {
+                "slot": {
+                  "type": "argument",
+                  "argument": {
+                    "type": "minecraft:integer",
+                    "max": 8,
+                    "min": 0
+                  },
+                  "executable": true
+                }
+              }
+            },
             "mine": {
               "type": "literal",
               "children": {
                 "pos": {
                   "type": "argument",
-                  "parser": "minecraft:block_pos",
+                  "argument": {
+                    "type": "minecraft:block_pos"
+                  },
                   "executable": true
                 }
               }
@@ -1253,8 +2368,8 @@
               "children": {
                 "slot": {
                   "type": "argument",
-                  "parser": "brigadier:integer",
-                  "properties": {
+                  "argument": {
+                    "type": "minecraft:integer",
                     "max": 9,
                     "min": 1
                   },
@@ -1267,7 +2382,9 @@
               "children": {
                 "active": {
                   "type": "argument",
-                  "parser": "brigadier:bool",
+                  "argument": {
+                    "type": "minecraft:bool"
+                  },
                   "executable": true
                 }
               }
@@ -1281,7 +2398,9 @@
               "children": {
                 "active": {
                   "type": "argument",
-                  "parser": "brigadier:bool",
+                  "argument": {
+                    "type": "minecraft:bool"
+                  },
                   "executable": true
                 }
               }
@@ -1292,22 +2411,36 @@
             },
             "use": {
               "type": "literal",
+              "executable": true,
               "children": {
                 "block": {
                   "type": "literal",
                   "children": {
                     "pos": {
                       "type": "argument",
-                      "parser": "minecraft:vec3",
+                      "argument": {
+                        "type": "minecraft:vec3",
+                        "auto_center": false
+                      },
                       "executable": true,
                       "children": {
                         "direction": {
                           "type": "argument",
-                          "parser": "brigadier:string",
-                          "properties": {
-                            "type": "word"
+                          "argument": {
+                            "type": "minecraft:word"
                           },
-                          "executable": true
+                          "executable": true,
+                          "custom_suggestion": {
+                            "type": "minecraft:literal",
+                            "values": [
+                              "down",
+                              "up",
+                              "north",
+                              "south",
+                              "west",
+                              "east"
+                            ]
+                          }
                         }
                       }
                     }
@@ -1318,16 +2451,19 @@
                   "children": {
                     "entity": {
                       "type": "argument",
-                      "parser": "minecraft:entity",
-                      "properties": {
-                        "type": "entities",
-                        "amount": "single"
+                      "argument": {
+                        "type": "minecraft:entity",
+                        "players_only": false,
+                        "single_result": true
                       },
                       "executable": true,
                       "children": {
                         "pos": {
                           "type": "argument",
-                          "parser": "minecraft:vec3",
+                          "argument": {
+                            "type": "minecraft:vec3",
+                            "auto_center": false
+                          },
                           "executable": true
                         }
                       }
@@ -1340,23 +2476,69 @@
                 }
               }
             }
+          },
+          "custom_suggestion": {
+            "type": "minecraft:ask_server"
           }
+        }
+      },
+      "permissions": {
+        "type": "minecraft:require",
+        "permission": {
+          "type": "minecraft:command_level",
+          "level": "gamemasters"
         }
       }
     },
     "fail": {
       "type": "literal",
+      "executable": true,
       "children": {
         "message": {
           "type": "argument",
-          "parser": "minecraft:component",
+          "argument": {
+            "type": "minecraft:component"
+          },
           "executable": true
+        }
+      },
+      "permissions": {
+        "type": "minecraft:require",
+        "permission": {
+          "type": "minecraft:command_level",
+          "level": "gamemasters"
+        }
+      }
+    },
+    "log": {
+      "type": "literal",
+      "children": {
+        "message": {
+          "type": "argument",
+          "argument": {
+            "type": "minecraft:component"
+          },
+          "executable": true
+        }
+      },
+      "permissions": {
+        "type": "minecraft:require",
+        "permission": {
+          "type": "minecraft:command_level",
+          "level": "gamemasters"
         }
       }
     },
     "succeed": {
       "type": "literal",
-      "executable": true
+      "executable": true,
+      "permissions": {
+        "type": "minecraft:require",
+        "permission": {
+          "type": "minecraft:command_level",
+          "level": "gamemasters"
+        }
+      }
     }
   }
 }

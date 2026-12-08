@@ -1066,6 +1066,17 @@
       "value": "eyd0ZXh0dXJlcyc6IHsnU0tJTic6IHsndXJsJzogJ2h0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGNkOGI2YzYzMjE2ZTViYjYxYzg4ZGQwNTUwNjg3YmMxNDZmODY3NjdkMTA5YzVmMjk0MjY2NmY1MTI4MDQxMyd9fX0=",
       "hash": "73367ae720fb1df246057aaccb4ff07e298e1869",
       "parent_module": "gm4_liquid_tanks"
+    },
+    "gm4_potion_liquids:liquids/freezing": {
+      "uuid": [
+        1737075029,
+        1450199065,
+        -1665715973,
+        -804047729
+      ],
+      "value": "eyd0ZXh0dXJlcyc6IHsnU0tJTic6IHsndXJsJzogJ2h0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDY4NzI4Mzk2NWZiZWM0NTkwMTk4ZmVlMDk1MzFiMzVmMDQ1MjZmMzY2YWI5ZDdjZTgxM2Q1YTAxOTVlZDA3Yyd9fX0=",
+      "hash": "731b61d1ded70ea0277bb08f3a49ec9ce1f1637b",
+      "parent_module": "gm4_potion_liquids"
     }
   },
   "nonnative_references": {

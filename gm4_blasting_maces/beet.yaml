@@ -1,6 +1,6 @@
 id: gm4_blasting_maces
 name: Blasting Maces
-version: 1.1.X
+version: 1.2.X
 
 data_pack:
   load: .

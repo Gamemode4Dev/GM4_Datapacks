@@ -1,6 +1,6 @@
 id: gm4_hooked_entity
 name: Gamemode 4 Hooked Entity Selection
-version: 1.1.X
+version: 1.2.X
 description: Allows other datapacks to run functions on the entity that a player hooked with a fishing rod.
 
 data_pack:

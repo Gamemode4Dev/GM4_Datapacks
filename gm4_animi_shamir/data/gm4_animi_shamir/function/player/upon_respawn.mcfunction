@@ -3,8 +3,7 @@
 # at @s
 # run from gm4_animi_shamir:player/wait_for_respawn
 
-# reset score and advancement
-advancement revoke @s only gm4_animi_shamir:death
+# reset score
 scoreboard players reset @s gm4_animi_deaths
 
 # return animi item(s) if this player had at least one animi item

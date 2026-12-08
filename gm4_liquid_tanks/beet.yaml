@@ -1,6 +1,6 @@
 id: gm4_liquid_tanks
 name: Liquid Tanks
-version: 3.2.X
+version: 3.3.X
 
 data_pack:
   load: .
@@ -23,7 +23,7 @@ meta:
   gm4:
     versioning:
       required:
-        lib_machines: 1.6.0
+        lib_machines: 1.7.0
       schedule_loops: [main]
     model_data:
       - item: player_head
