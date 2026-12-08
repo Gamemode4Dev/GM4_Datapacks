@@ -20,6 +20,9 @@ meta:
       description: Automatically latch on to a tripwire to sail through the sky on a suspended line!
       recommended:
         - gm4_vertical_rails
+      sponsor:
+        name: suppergerrie2
+        game_profile: a586b43a-8172-4162-96d9-1f058395cf7b
       notes: []
     modrinth:
       project_id: EpgLRkLf
