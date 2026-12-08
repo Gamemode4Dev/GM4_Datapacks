@@ -12,6 +12,7 @@ mangrove,minecraft:block.wooden_door.open,minecraft:block.wooden_door.close
 oak,minecraft:block.wooden_door.open,minecraft:block.wooden_door.close
 oxidized_copper,minecraft:block.copper_door.open,minecraft:block.copper_door.close
 pale_oak,minecraft:block.wooden_door.open,minecraft:block.wooden_door.close
+poplar,minecraft:block.wooden_door.open,minecraft:block.wooden_door.close
 spruce,minecraft:block.wooden_door.open,minecraft:block.wooden_door.close
 warped,minecraft:block.nether_wood_door.open,minecraft:block.nether_wood_door.close
 waxed_copper,minecraft:block.copper_door.open,minecraft:block.copper_door.close
