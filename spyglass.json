@@ -1,6 +1,6 @@
 {
   "env": {
-    "gameVersion": "26.4-rc-1",
+    "gameVersion": "26.4",
     "exclude": [
       ".*/**",
       "docs/**",
