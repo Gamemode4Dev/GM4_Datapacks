@@ -58,6 +58,9 @@ meta:
         - gm4_reeling_rods
         - gm4_live_catch
       notes: []
+      sponsor:
+        name: Vera de Block
+        game_profile: c61f2157-38a7-4886-af14-ae5896018e6c
     modrinth:
       project_id: BbEwao9o
     smithed:

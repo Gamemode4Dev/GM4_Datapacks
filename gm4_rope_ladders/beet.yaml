@@ -22,6 +22,9 @@ meta:
       description: Climbing downward has never been easier!
       recommended: []
       notes: []
+      sponsor:
+        name: Modulorium
+        game_profile: 2f19c95c-2e3d-4913-ba3a-eff0918499c3
     modrinth:
       project_id: wN3RC3Zr
     smithed:

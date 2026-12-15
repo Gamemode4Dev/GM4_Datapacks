@@ -33,6 +33,9 @@ meta:
         - gm4_ziprails
         - gm4_vertical_rails
       notes: []
+      sponsor:
+        name: Rhinorulez
+        game_profile: 4b7c0430-ca32-4a1f-babf-bc2137242dcb
     modrinth:
       project_id: L32wQVcn
     smithed:
