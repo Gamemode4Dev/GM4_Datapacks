@@ -1,5 +1,5 @@
 {
-  "last_commit": "64bf2a3822f2c69d9ce60ed635c663ca533c3560",
+  "last_commit": "2caf814637deb89d989b25ff51b359b7db5a725f",
   "modules": [
     {
       "id": "gm4_animi_shamir",
@@ -610,7 +610,10 @@
       "requires": [],
       "description": "Shoot more than just arrows! Crossbow Cartridges allows your crossbow to fire a variety of projectiles; Shoot Pufferfish, Tripwires, Torches, and many more. Synergizes nicely with the Ziprails Module for easy Ziprail construction.",
       "recommends": [],
-      "sponsor": null,
+      "sponsor": {
+        "name": "ShadowSlam",
+        "game_profile": "859f0fbe-4a08-4e17-bdc7-ec9224780292"
+      },
       "minecraft": [
         "26.4"
       ],
@@ -895,7 +898,10 @@
         "gm4_reeling_rods",
         "gm4_live_catch"
       ],
-      "sponsor": null,
+      "sponsor": {
+        "name": "Vera de Block",
+        "game_profile": "c61f2157-38a7-4886-af14-ae5896018e6c"
+      },
       "minecraft": [
         "26.4"
       ],
@@ -1977,7 +1983,10 @@
       "requires": [],
       "description": "Climbing downward has never been easier!",
       "recommends": [],
-      "sponsor": null,
+      "sponsor": {
+        "name": "Modulorium",
+        "game_profile": "2f19c95c-2e3d-4913-ba3a-eff0918499c3"
+      },
       "minecraft": [
         "26.4"
       ],
@@ -2503,7 +2512,10 @@
         "gm4_ziprails",
         "gm4_vertical_rails"
       ],
-      "sponsor": null,
+      "sponsor": {
+        "name": "Rhinorulez",
+        "game_profile": "4b7c0430-ca32-4a1f-babf-bc2137242dcb"
+      },
       "minecraft": [
         "26.4"
       ],
@@ -2815,7 +2827,10 @@
       "recommends": [
         "gm4_vertical_rails"
       ],
-      "sponsor": null,
+      "sponsor": {
+        "name": "suppergerrie2",
+        "game_profile": "a586b43a-8172-4162-96d9-1f058395cf7b"
+      },
       "minecraft": [
         "26.4"
       ],
